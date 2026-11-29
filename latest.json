@@ -1,5 +1,150 @@
 [
   {
+    "id": "1378537",
+    "title": "Mirzapur: The Movie",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/nTkQBI8ldvPByIkxsemGxtKlr8E.jpg",
+    "updatedAt": "2026-11-29T14:27:39.697Z"
+  },
+  {
+    "id": "4951",
+    "title": "10 Things I Hate About You",
+    "type": "movie",
+    "year": "1999",
+    "backdrop": "https://image.tmdb.org/t/p/w500/o8NbcpgY4J8MwHNPxFxTgceYYc.jpg",
+    "updatedAt": "2026-11-29T14:27:11.361Z"
+  },
+  {
+    "id": "662231",
+    "title": "Hacked",
+    "type": "movie",
+    "year": "2020",
+    "backdrop": "https://image.tmdb.org/t/p/w500/tIIQ7Mpz5fv6207wCK3RQoLzPvC.jpg",
+    "updatedAt": "2026-11-29T14:26:20.536Z"
+  },
+  {
+    "id": "969681",
+    "title": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
+    "updatedAt": "2026-11-29T14:18:56.088Z"
+  },
+  {
+    "id": "1194963",
+    "title": "Noise",
+    "type": "movie",
+    "year": "2025",
+    "backdrop": "https://image.tmdb.org/t/p/w500/5KJ5Qf36rmgpI4SgG7z1lyMwxvT.jpg",
+    "updatedAt": "2026-11-29T14:18:11.424Z"
+  },
+  {
+    "id": "334412",
+    "title": "Student of the Year: After Dark",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/korcgv34LrO7YVsQaQRfoz7Sn9g.jpg",
+    "updatedAt": "2026-11-29T14:17:14.345Z"
+  },
+  {
+    "id": "94796",
+    "title": "Crash Landing on You",
+    "type": "tv",
+    "season": 1,
+    "episode": 16,
+    "backdrop": "https://image.tmdb.org/t/p/w500/xR126BEtfrU2cwIB2hIJVDMr6MO.jpg",
+    "updatedAt": "2026-11-29T14:16:09.657Z"
+  },
+  {
+    "id": "1709391",
+    "title": "Hanuman Ansh",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/5w0NtLHeDHd0jknXhArLvuvh57H.jpg",
+    "updatedAt": "2026-11-29T14:14:45.065Z"
+  },
+  {
+    "id": "11436",
+    "title": "Bigg Boss",
+    "type": "tv",
+    "season": 20,
+    "episode": 84,
+    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
+    "updatedAt": "2026-11-29T14:02:16.089Z"
+  },
+  {
+    "id": "8426",
+    "title": "MTV Roadies",
+    "type": "tv",
+    "season": 21,
+    "episode": 13,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2kEe8kiXc0cJUdmwIjnhXwxIEPL.jpg",
+    "updatedAt": "2026-11-29T14:00:58.217Z"
+  },
+  {
+    "id": "127529",
+    "title": "Bloodhounds",
+    "type": "tv",
+    "season": 1,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/iHHpiZ325jH7V59IajdBhANOMoB.jpg",
+    "updatedAt": "2026-11-29T10:32:45.503Z"
+  },
+  {
+    "id": "293607",
+    "title": "100 Days of Deception",
+    "type": "tv",
+    "season": 1,
+    "episode": 9,
+    "backdrop": "https://image.tmdb.org/t/p/w500/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
+    "updatedAt": "2026-11-29T10:30:20.279Z"
+  },
+  {
+    "id": "229891",
+    "title": "Can This Love Be Translated?",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/kn4RmKUMA1C7oBU9JOesEz6ZXG9.jpg",
+    "updatedAt": "2026-11-29T10:00:42.088Z"
+  },
+  {
+    "id": "801688",
+    "title": "Kalki 2898-AD",
+    "type": "movie",
+    "year": "2024",
+    "backdrop": "https://image.tmdb.org/t/p/w500/uWMV6aGPik8DCjehP1umgkr2SBS.jpg",
+    "updatedAt": "2026-11-28T16:45:14.440Z"
+  },
+  {
+    "id": "117376",
+    "title": "Vincenzo",
+    "type": "tv",
+    "season": 1,
+    "episode": 19,
+    "backdrop": "https://image.tmdb.org/t/p/w500/cQwu0TKuXXFfPKc5i8nZ0PsgeQC.jpg",
+    "updatedAt": "2026-11-28T13:13:39.710Z"
+  },
+  {
+    "id": "284052",
+    "title": "Doctor Strange",
+    "type": "movie",
+    "year": "2016",
+    "backdrop": "https://image.tmdb.org/t/p/w500/brbkEQAe6BKmPCLdqBkVNNZqlql.jpg",
+    "updatedAt": "2026-11-28T11:36:31.725Z"
+  },
+  {
+    "id": "210733",
+    "title": "Hidden Love",
+    "type": "tv",
+    "season": 1,
+    "episode": 26,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lVlTnDwfD3cZxywI4972YRTEa1Y.jpg",
+    "updatedAt": "2026-11-28T11:31:12.190Z"
+  },
+  {
     "id": "1339713",
     "title": "Obsession",
     "type": "movie",
@@ -23,149 +168,5 @@
     "year": "2024",
     "backdrop": "https://image.tmdb.org/t/p/w500/fNVL9c6PV97ZKVOZJlnfdjtAjlX.jpg",
     "updatedAt": "2026-11-28T02:33:47.675Z"
-  },
-  {
-    "id": "1263337",
-    "title": "Heart of the Beast",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/nlqHh1zGH8HYERr4eRICN9ligk.jpg",
-    "updatedAt": "2026-11-28T02:33:30.452Z"
-  },
-  {
-    "id": "289423",
-    "title": "Take Charge of My Heart",
-    "type": "tv",
-    "season": 1,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/6NAy0c79IPyT4AE4gzD7n4iZ3FR.jpg",
-    "updatedAt": "2026-11-28T02:29:24.804Z"
-  },
-  {
-    "id": "343711",
-    "title": "Bhedh: Sach Ki Keemat",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/klbNhE0maQCDSgia5ieIE30Gmbr.jpg",
-    "updatedAt": "2026-11-28T02:18:19.540Z"
-  },
-  {
-    "id": "1506401",
-    "title": "The Child",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-    "updatedAt": "2026-11-28T02:13:33.269Z"
-  },
-  {
-    "id": "1480665",
-    "title": "The Hunchback, Soul of Paris",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-    "updatedAt": "2026-11-28T02:08:38.357Z"
-  },
-  {
-    "id": "1510775",
-    "title": "Gunmaaster G9",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/l2mK4l8DI57CMAXlERKiaJE3v0y.jpg",
-    "updatedAt": "2026-11-28T02:04:41.236Z"
-  },
-  {
-    "id": "1209723",
-    "title": "Yeh Prem Mol Liya",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/ixHRFxlPRqCvCJ5gk0aScUAEfrx.jpg",
-    "updatedAt": "2026-11-28T02:00:32.910Z"
-  },
-  {
-    "id": "119769",
-    "title": "Taxi Driver",
-    "type": "tv",
-    "season": 3,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/ehcc0Aiva7r3rbsdo1cMKLkkjzB.jpg",
-    "updatedAt": "2026-11-27T19:24:15.984Z"
-  },
-  {
-    "id": "243084",
-    "title": "Love Game in Eastern Fantasy",
-    "type": "tv",
-    "season": 1,
-    "episode": 32,
-    "backdrop": "https://image.tmdb.org/t/p/w500/7lRygOChXVhMc2nr4fIxoHL22wy.jpg",
-    "updatedAt": "2026-11-27T19:19:15.249Z"
-  },
-  {
-    "id": "265195",
-    "title": "Wild Tales",
-    "type": "movie",
-    "year": "2014",
-    "backdrop": "https://image.tmdb.org/t/p/w500/nwaKzbkyks0B4PKyK8RMBeTFJQZ.jpg",
-    "updatedAt": "2026-11-27T19:14:40.945Z"
-  },
-  {
-    "id": "110316",
-    "title": "Alice in Borderland",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/i6vV0LDMnyFFT3yBysMHvpWEZor.jpg",
-    "updatedAt": "2026-11-27T19:12:18.978Z"
-  },
-  {
-    "id": "1709391",
-    "title": "Hanuman Ansh",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/5w0NtLHeDHd0jknXhArLvuvh57H.jpg",
-    "updatedAt": "2026-11-27T19:07:22.144Z"
-  },
-  {
-    "id": "10138",
-    "title": "Iron Man 2",
-    "type": "movie",
-    "year": "2010",
-    "backdrop": "https://image.tmdb.org/t/p/w500/wWu57zGqpAt7K746drOSjbwfIfe.jpg",
-    "updatedAt": "2026-11-27T17:05:18.568Z"
-  },
-  {
-    "id": "229891",
-    "title": "Can This Love Be Translated?",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/kn4RmKUMA1C7oBU9JOesEz6ZXG9.jpg",
-    "updatedAt": "2026-11-27T17:01:18.848Z"
-  },
-  {
-    "id": "94664",
-    "title": "Mushoku Tensei: Jobless Reincarnation",
-    "type": "tv",
-    "season": 3,
-    "episode": 13,
-    "backdrop": "https://image.tmdb.org/t/p/w500/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
-    "updatedAt": "2026-11-27T16:57:46.280Z"
-  },
-  {
-    "id": "1429",
-    "title": "Attack on Titan",
-    "type": "tv",
-    "season": 4,
-    "episode": 14,
-    "backdrop": "https://image.tmdb.org/t/p/w500/kAPsxKEAaCYKPOVmrBzhGpLMQLh.jpg",
-    "updatedAt": "2026-11-27T16:48:37.921Z"
-  },
-  {
-    "id": "1542261",
-    "title": "Doraemon: New Nobita and the Castle of the Undersea Devil",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
-    "updatedAt": "2026-11-27T16:43:10.344Z"
   }
 ]
