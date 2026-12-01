@@ -1,5 +1,14 @@
 [
   {
+    "id": "294607",
+    "title": "Trinity",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+    "updatedAt": "2026-12-01T16:18:53.243Z"
+  },
+  {
     "id": "70523",
     "title": "Dark",
     "type": "tv",
@@ -161,14 +170,5 @@
     "episode": 9,
     "backdrop": "https://image.tmdb.org/t/p/w500/qAOaAKrUQW9qRJxtb1YGsMlnBWm.jpg",
     "updatedAt": "2026-12-01T11:49:03.141Z"
-  },
-  {
-    "id": "306118",
-    "title": "Arafta (Bound By Fate)",
-    "type": "tv",
-    "season": 2,
-    "episode": 14,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3zXQwdeIKxazDMunGwKO6E5FNqz.jpg",
-    "updatedAt": "2026-12-01T11:37:39.795Z"
   }
 ]
