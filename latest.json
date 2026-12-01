@@ -1,5 +1,82 @@
 [
   {
+    "id": "70523",
+    "title": "Dark",
+    "type": "tv",
+    "season": 3,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/xWp8VB2Bt6mvVTTSXt0kFRy0A9b.jpg",
+    "updatedAt": "2026-12-01T16:12:22.732Z"
+  },
+  {
+    "id": "291507",
+    "title": "The Body",
+    "type": "tv",
+    "season": 1,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+    "updatedAt": "2026-12-01T16:10:04.013Z"
+  },
+  {
+    "id": "293607",
+    "title": "100 Days of Deception",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
+    "updatedAt": "2026-12-01T16:08:19.027Z"
+  },
+  {
+    "id": "68721",
+    "title": "Iron Man 3",
+    "type": "movie",
+    "year": "2013",
+    "backdrop": "https://image.tmdb.org/t/p/w500/rIUa56zPJ7RmkxvWAQGL8x86G6j.jpg",
+    "updatedAt": "2026-12-01T16:06:07.741Z"
+  },
+  {
+    "id": "334412",
+    "title": "Student of the Year: After Dark",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/korcgv34LrO7YVsQaQRfoz7Sn9g.jpg",
+    "updatedAt": "2026-12-01T16:04:53.828Z"
+  },
+  {
+    "id": "344186",
+    "title": "Melbourne Mates",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3lRnx2U4pQM7aC1VBw24rExucGn.jpg",
+    "updatedAt": "2026-12-01T13:49:10.951Z"
+  },
+  {
+    "id": "1848397",
+    "title": "Ishaara - A Campus Beats Movie",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/kUs2kiWi38xkhvW6GEeIrIcDya.jpg",
+    "updatedAt": "2026-12-01T13:47:39.446Z"
+  },
+  {
+    "id": "1741419",
+    "title": "WWE Survivor Series: WarGames 2026",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/cuTP7tM1geeqAaThcwO9BsRzd7n.jpg",
+    "updatedAt": "2026-12-01T13:47:14.582Z"
+  },
+  {
+    "id": "5951",
+    "title": "The Jane Austen Book Club",
+    "type": "movie",
+    "year": "2007",
+    "backdrop": "https://image.tmdb.org/t/p/w500/xwezKCIMj47iMpC65Rf54pcqJKO.jpg",
+    "updatedAt": "2026-12-01T13:46:29.071Z"
+  },
+  {
     "id": "335787",
     "title": "Family Full House with Rohit Sharma",
     "type": "tv",
@@ -93,82 +170,5 @@
     "episode": 14,
     "backdrop": "https://image.tmdb.org/t/p/w500/3zXQwdeIKxazDMunGwKO6E5FNqz.jpg",
     "updatedAt": "2026-12-01T11:37:39.795Z"
-  },
-  {
-    "id": "307853",
-    "title": "Sunshine through the Rain",
-    "type": "tv",
-    "season": 1,
-    "episode": 24,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3d0tcjjfbL710Tj0BkypXpXdKVR.jpg",
-    "updatedAt": "2026-12-01T11:24:54.325Z"
-  },
-  {
-    "id": "1408162",
-    "title": "Vishwanath & Sons",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/mHTkvCDHIazVnmO3FborbN2j9t5.jpg",
-    "updatedAt": "2026-12-01T11:22:50.844Z"
-  },
-  {
-    "id": "575265",
-    "title": "Mission: Impossible - The Final Reckoning",
-    "type": "movie",
-    "year": "2025",
-    "backdrop": "https://image.tmdb.org/t/p/w500/aIsaPMWTbqEsL4tAhcofm4i7J2j.jpg",
-    "updatedAt": "2026-12-01T11:20:57.859Z"
-  },
-  {
-    "id": "284052",
-    "title": "Doctor Strange",
-    "type": "movie",
-    "year": "2016",
-    "backdrop": "https://image.tmdb.org/t/p/w500/brbkEQAe6BKmPCLdqBkVNNZqlql.jpg",
-    "updatedAt": "2026-12-01T11:09:10.118Z"
-  },
-  {
-    "id": "247769",
-    "title": "The Great Indian Kapil Show",
-    "type": "tv",
-    "season": 5,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cACVBkXIekKwpdjVET7qtGWbC5J.jpg",
-    "updatedAt": "2026-11-30T17:17:09.701Z"
-  },
-  {
-    "id": "334412",
-    "title": "Student of the Year: After Dark",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/korcgv34LrO7YVsQaQRfoz7Sn9g.jpg",
-    "updatedAt": "2026-11-30T09:06:09.840Z"
-  },
-  {
-    "id": "109445",
-    "title": "Frozen",
-    "type": "movie",
-    "year": "2013",
-    "backdrop": "https://image.tmdb.org/t/p/w500/irwWmcOOZ0xaXlvhiJynFKmFbnE.jpg",
-    "updatedAt": "2026-11-30T04:11:59.332Z"
-  },
-  {
-    "id": "94664",
-    "title": "Mushoku Tensei: Jobless Reincarnation",
-    "type": "tv",
-    "season": 3,
-    "episode": 13,
-    "backdrop": "https://image.tmdb.org/t/p/w500/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
-    "updatedAt": "2026-11-30T03:53:54.898Z"
-  },
-  {
-    "id": "218539",
-    "title": "My Demon",
-    "type": "tv",
-    "season": 1,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/evhyKVCquKhhwceubBnEOae0TyQ.jpg",
-    "updatedAt": "2026-11-30T03:47:06.577Z"
   }
 ]
