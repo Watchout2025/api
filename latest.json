@@ -1,173 +1,174 @@
 [
   {
-    "id": "672",
-    "title": "Harry Potter and the Chamber of Secrets",
-    "type": "movie",
-    "year": "2002",
-    "backdrop": "https://image.tmdb.org/t/p/w500/qKymnd9gwdxYuQmdZe2xfXQC16x.jpg",
-    "updatedAt": "2026-12-02T09:28:55.830Z"
-  },
-  {
-    "id": "218539",
-    "title": "My Demon",
+    "id": "14544",
+    "title": "Koffee with Karan",
     "type": "tv",
-    "season": 1,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/evhyKVCquKhhwceubBnEOae0TyQ.jpg",
-    "updatedAt": "2026-12-02T09:27:47.606Z"
-  },
-  {
-    "id": "1654566",
-    "title": "Vibe",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/5hAoHK3oWtqX2uJiueUQhnyRy0P.jpg",
-    "updatedAt": "2026-12-02T09:26:31.414Z"
-  },
-  {
-    "id": "276161",
-    "title": "Teach You a Lesson",
-    "type": "tv",
-    "season": 1,
-    "episode": 9,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3pi7MLqfErHDUkMh2hjumbkUkQp.jpg",
-    "updatedAt": "2026-12-02T09:22:56.326Z"
-  },
-  {
-    "id": "1011985",
-    "title": "Kung Fu Panda 4",
-    "type": "movie",
-    "year": "2024",
-    "backdrop": "https://image.tmdb.org/t/p/w500/jBO0BcpfHPP79qZMxwYPVX8ozec.jpg",
-    "updatedAt": "2026-12-02T09:20:37.526Z"
-  },
-  {
-    "id": "83533",
-    "title": "Avatar: Fire and Ash",
-    "type": "movie",
-    "year": "2025",
-    "backdrop": "https://image.tmdb.org/t/p/w500/5eVDG1Jkt59mCadrobDxTiolQZ.jpg",
-    "updatedAt": "2026-12-02T03:13:27.369Z"
-  },
-  {
-    "id": "91363",
-    "title": "What If...?",
-    "type": "tv",
-    "season": 3,
+    "season": 9,
     "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/c8CPhNYTiovQoEGFsJAauWkggRg.jpg",
-    "updatedAt": "2026-12-02T02:52:49.442Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/h4hRKSbgtn9l7AmD5nph5vlYyJo.jpg",
+    "updatedAt": "2026-12-04T07:46:44.341Z"
   },
   {
-    "id": "294607",
-    "title": "Trinity",
+    "id": "312359",
+    "title": "Dragon Ball Super: Beerus",
     "type": "tv",
     "season": 1,
-    "episode": 7,
-    "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-    "updatedAt": "2026-12-01T16:18:53.243Z"
-  },
-  {
-    "id": "70523",
-    "title": "Dark",
-    "type": "tv",
-    "season": 3,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/xWp8VB2Bt6mvVTTSXt0kFRy0A9b.jpg",
-    "updatedAt": "2026-12-01T16:12:22.732Z"
-  },
-  {
-    "id": "291507",
-    "title": "The Body",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-    "updatedAt": "2026-12-01T16:10:04.013Z"
-  },
-  {
-    "id": "293607",
-    "title": "100 Days of Deception",
-    "type": "tv",
-    "season": null,
-    "episode": null,
-    "backdrop": "https://image.tmdb.org/t/p/w500/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
-    "updatedAt": "2026-12-01T16:08:19.027Z"
-  },
-  {
-    "id": "68721",
-    "title": "Iron Man 3",
-    "type": "movie",
-    "year": "2013",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rIUa56zPJ7RmkxvWAQGL8x86G6j.jpg",
-    "updatedAt": "2026-12-01T16:06:07.741Z"
-  },
-  {
-    "id": "334412",
-    "title": "Student of the Year: After Dark",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/korcgv34LrO7YVsQaQRfoz7Sn9g.jpg",
-    "updatedAt": "2026-12-01T16:04:53.828Z"
-  },
-  {
-    "id": "344186",
-    "title": "Melbourne Mates",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3lRnx2U4pQM7aC1VBw24rExucGn.jpg",
-    "updatedAt": "2026-12-01T13:49:10.951Z"
-  },
-  {
-    "id": "1848397",
-    "title": "Ishaara - A Campus Beats Movie",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/kUs2kiWi38xkhvW6GEeIrIcDya.jpg",
-    "updatedAt": "2026-12-01T13:47:39.446Z"
-  },
-  {
-    "id": "1741419",
-    "title": "WWE Survivor Series: WarGames 2026",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/cuTP7tM1geeqAaThcwO9BsRzd7n.jpg",
-    "updatedAt": "2026-12-01T13:47:14.582Z"
-  },
-  {
-    "id": "5951",
-    "title": "The Jane Austen Book Club",
-    "type": "movie",
-    "year": "2007",
-    "backdrop": "https://image.tmdb.org/t/p/w500/xwezKCIMj47iMpC65Rf54pcqJKO.jpg",
-    "updatedAt": "2026-12-01T13:46:29.071Z"
-  },
-  {
-    "id": "335787",
-    "title": "Family Full House with Rohit Sharma",
-    "type": "tv",
-    "season": 1,
-    "episode": 22,
-    "backdrop": "https://image.tmdb.org/t/p/w500/bWyYwK9ecgUlGBt9J8qym8VqfMw.jpg",
-    "updatedAt": "2026-12-01T13:45:11.264Z"
+    "episode": 4,
+    "backdrop": "https://image.tmdb.org/t/p/w500/ycaeQclsoHdEVLIRZDOLY2oq7E2.jpg",
+    "updatedAt": "2026-12-04T07:44:21.908Z"
   },
   {
     "id": "11436",
     "title": "Bigg Boss",
     "type": "tv",
     "season": 20,
-    "episode": 86,
+    "episode": 89,
     "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-01T13:44:17.614Z"
+    "updatedAt": "2026-12-04T07:42:50.108Z"
   },
   {
-    "id": "245891",
-    "title": "John Wick",
+    "id": "206285",
+    "title": "Nacho",
+    "type": "tv",
+    "season": 1,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2EkVfJlLCns0JD4tgXtymNVvkjr.jpg",
+    "updatedAt": "2026-12-04T07:41:40.988Z"
+  },
+  {
+    "id": "1379537",
+    "title": "The Gallerist",
     "type": "movie",
-    "year": "2014",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rQhuJY3gCOEq0DZBnyICAwxDEuj.jpg",
-    "updatedAt": "2026-12-01T13:21:34.631Z"
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+    "updatedAt": "2026-12-04T07:34:34.117Z"
+  },
+  {
+    "id": "1645554",
+    "title": "Dalimb",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
+    "updatedAt": "2026-12-04T07:32:17.124Z"
+  },
+  {
+    "id": "1402181",
+    "title": "Scene",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+    "updatedAt": "2026-12-04T07:31:55.260Z"
+  },
+  {
+    "id": "1621552",
+    "title": "Facing El Chapo",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/etFPzmqXZlHDderOCgg3YjQswT1.jpg",
+    "updatedAt": "2026-12-03T17:07:13.446Z"
+  },
+  {
+    "id": "285993",
+    "title": "BLACK TORCH",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/fy1R05K8zCUFmQG6f1Wn4gPwte4.jpg",
+    "updatedAt": "2026-12-03T16:54:50.966Z"
+  },
+  {
+    "id": "291496",
+    "title": "Our Sticky Love",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3Yypc9omHiqUAL46ciYHkyAfjOr.jpg",
+    "updatedAt": "2026-12-03T13:07:48.483Z"
+  },
+  {
+    "id": "288672",
+    "title": "Pride and Prejudice",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "updatedAt": "2026-12-03T12:12:36.632Z"
+  },
+  {
+    "id": "781732",
+    "title": "Animal",
+    "type": "movie",
+    "year": "2023",
+    "backdrop": "https://image.tmdb.org/t/p/w500/jZgd1Ryzfqaobb8O0IO428xEwsB.jpg",
+    "updatedAt": "2026-12-03T11:37:21.140Z"
+  },
+  {
+    "id": "205838",
+    "title": "Sex Story: Fifty Shades of Grey",
+    "type": "movie",
+    "year": "2015",
+    "backdrop": "https://image.tmdb.org/t/p/w500/sp578WpKPmaJJ5fIHLVaDpZAy4V.jpg",
+    "updatedAt": "2026-12-03T11:33:49.299Z"
+  },
+  {
+    "id": "236356",
+    "title": "Family Matters",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
+    "updatedAt": "2026-12-03T11:32:32.860Z"
+  },
+  {
+    "id": "229891",
+    "title": "Can This Love Be Translated?",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/kn4RmKUMA1C7oBU9JOesEz6ZXG9.jpg",
+    "updatedAt": "2026-12-03T11:26:37.309Z"
+  },
+  {
+    "id": "1108427",
+    "title": "Moana",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/bmzkFxTZGHW4BlKL6kLm7TDyW4f.jpg",
+    "updatedAt": "2026-12-03T07:37:55.464Z"
+  },
+  {
+    "id": "200709",
+    "title": "Weak Hero",
+    "type": "tv",
+    "season": 2,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2Zx455jE4wHTDeZcZuAfElbsH07.jpg",
+    "updatedAt": "2026-12-03T07:36:42.913Z"
+  },
+  {
+    "id": "652",
+    "title": "Troy",
+    "type": "movie",
+    "year": "2004",
+    "backdrop": "https://image.tmdb.org/t/p/w500/bQWhc4BVzODExgBpK0HREWrvWAu.jpg",
+    "updatedAt": "2026-12-03T07:23:53.624Z"
+  },
+  {
+    "id": "99966",
+    "title": "All of Us Are Dead",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/5P7CfkBUajHkNlrCHvHAYd3IGDg.jpg",
+    "updatedAt": "2026-12-03T05:13:48.950Z"
+  },
+  {
+    "id": "66732",
+    "title": "Stranger Things",
+    "type": "tv",
+    "season": 5,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/89T83vE1ol8wcI879LutCqv7hMa.jpg",
+    "updatedAt": "2026-12-02T13:01:15.850Z"
   }
 ]
