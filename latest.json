@@ -1,5 +1,31 @@
 [
   {
+    "id": "101352",
+    "title": "Panchayat",
+    "type": "tv",
+    "season": 5,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/nbUL7IsDoqFzer3hUfhFQWnxs1s.jpg",
+    "updatedAt": "2026-12-04T10:59:40.590Z"
+  },
+  {
+    "id": "288672",
+    "title": "Pride and Prejudice",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
+    "updatedAt": "2026-12-04T10:55:45.776Z"
+  },
+  {
+    "id": "429617",
+    "title": "Spider-Man: Far From Home",
+    "type": "movie",
+    "year": "2019",
+    "backdrop": "https://image.tmdb.org/t/p/w500/d5E3qLwmU6TyCHfcya1c6kFJnUQ.jpg",
+    "updatedAt": "2026-12-04T10:52:51.254Z"
+  },
+  {
     "id": "14544",
     "title": "Koffee with Karan",
     "type": "tv",
@@ -86,15 +112,6 @@
     "updatedAt": "2026-12-03T13:07:48.483Z"
   },
   {
-    "id": "288672",
-    "title": "Pride and Prejudice",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-    "updatedAt": "2026-12-03T12:12:36.632Z"
-  },
-  {
     "id": "781732",
     "title": "Animal",
     "type": "movie",
@@ -152,23 +169,5 @@
     "year": "2004",
     "backdrop": "https://image.tmdb.org/t/p/w500/bQWhc4BVzODExgBpK0HREWrvWAu.jpg",
     "updatedAt": "2026-12-03T07:23:53.624Z"
-  },
-  {
-    "id": "99966",
-    "title": "All of Us Are Dead",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/5P7CfkBUajHkNlrCHvHAYd3IGDg.jpg",
-    "updatedAt": "2026-12-03T05:13:48.950Z"
-  },
-  {
-    "id": "66732",
-    "title": "Stranger Things",
-    "type": "tv",
-    "season": 5,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/89T83vE1ol8wcI879LutCqv7hMa.jpg",
-    "updatedAt": "2026-12-02T13:01:15.850Z"
   }
 ]
