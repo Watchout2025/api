@@ -1,47 +1,131 @@
 [
   {
-    "id": "303552",
-    "title": "The Substitute",
-    "type": "tv",
-    "season": 1,
-    "episode": 4,
-    "backdrop": "https://image.tmdb.org/t/p/w500/k5JGISPFmkMam5jD5bgmI06QrpY.jpg",
-    "updatedAt": "2026-12-04T12:18:36.345Z"
+    "id": "1803837",
+    "title": "Summer Holidays",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/3ZXLQCJ8y85RVOa5XFMoPnWm3nX.jpg",
+    "updatedAt": "2026-12-05T08:23:06.446Z"
   },
   {
-    "id": "157061",
-    "title": "The Devil's Hour",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lvYp556Ilf8fkYswhwnB0j1JTQP.jpg",
-    "updatedAt": "2026-12-04T12:16:19.401Z"
+    "id": "1544847",
+    "title": "Pradhama Drishtiya Kuttakkar",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+    "updatedAt": "2026-12-05T08:22:16.334Z"
   },
   {
-    "id": "279246",
-    "title": "The Remarried Empress",
-    "type": "tv",
-    "season": 1,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cgLVWRtytMVXeqOMLu17HitKw3K.jpg",
-    "updatedAt": "2026-12-04T11:33:35.070Z"
+    "id": "204922",
+    "title": "Before I Go to Sleep",
+    "type": "movie",
+    "year": "2014",
+    "backdrop": "https://image.tmdb.org/t/p/w500/Qf366kUqyfGkB7Q3vqlB8I0VIR.jpg",
+    "updatedAt": "2026-12-05T08:21:50.974Z"
   },
   {
-    "id": "110316",
-    "title": "Alice in Borderland",
+    "id": "328925",
+    "title": "Chaalchitro: The Ekchala Murders",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
+    "updatedAt": "2026-12-05T08:21:10.846Z"
+  },
+  {
+    "id": "233732",
+    "title": "All the Love Our Hearts Carry",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
+    "updatedAt": "2026-12-05T08:18:21.815Z"
+  },
+  {
+    "id": "342384",
+    "title": "Dhai Chaal",
     "type": "tv",
     "season": 1,
     "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/i6vV0LDMnyFFT3yBysMHvpWEZor.jpg",
-    "updatedAt": "2026-12-04T11:13:15.471Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/gRfIn5w517R783qi7vZz4s7XyU7.jpg",
+    "updatedAt": "2026-12-05T08:15:43.878Z"
   },
   {
-    "id": "1213243",
-    "title": "Toxic",
+    "id": "11436",
+    "title": "Bigg Boss",
+    "type": "tv",
+    "season": 20,
+    "episode": 90,
+    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
+    "updatedAt": "2026-12-05T08:13:11.167Z"
+  },
+  {
+    "id": "218038",
+    "title": "Vivant",
+    "type": "tv",
+    "season": 1,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/efgCryR0sr3seqgi6cINmzMF8BN.jpg",
+    "updatedAt": "2026-12-05T08:11:16.103Z"
+  },
+  {
+    "id": "281722",
+    "title": "O Saathi Re",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+    "updatedAt": "2026-12-05T07:57:42.094Z"
+  },
+  {
+    "id": "1475768",
+    "title": "Maatrubhumi:  May War Rest in Peace",
     "type": "movie",
     "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/chVcgVAc6AwWJUEJhdLGysW9pCM.jpg",
-    "updatedAt": "2026-12-04T11:04:05.095Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/lC2rOfqGGFhPHSQ4xrsGd14CajZ.jpg",
+    "updatedAt": "2026-12-05T07:53:33.384Z"
+  },
+  {
+    "id": "1202033",
+    "title": "Enola Holmes 3",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/qtYKFgFZNEOtsmgl9Iax0gFJcWN.jpg",
+    "updatedAt": "2026-12-05T07:50:49.054Z"
+  },
+  {
+    "id": "132117",
+    "title": "Farzi",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/pbcusTSBfqZ9mfFAjyDkbu4JkeS.jpg",
+    "updatedAt": "2026-12-05T07:49:42.542Z"
+  },
+  {
+    "id": "1007757",
+    "title": "Swapped",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/idSpi0uC5d1eulFxMrKI9iY2Qg8.jpg",
+    "updatedAt": "2026-12-05T07:36:28.702Z"
+  },
+  {
+    "id": "1061474",
+    "title": "Superman",
+    "type": "movie",
+    "year": "2025",
+    "backdrop": "https://image.tmdb.org/t/p/w500/HQorbRuFTBlTbV6stD8FrvERso.jpg",
+    "updatedAt": "2026-12-05T07:34:34.103Z"
+  },
+  {
+    "id": "316407",
+    "title": "Lost to You",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lvhG3I2Xd7yjTJdpHsyejuRqkqb.jpg",
+    "updatedAt": "2026-12-05T04:35:53.387Z"
   },
   {
     "id": "101352",
@@ -50,125 +134,40 @@
     "season": 5,
     "episode": 8,
     "backdrop": "https://image.tmdb.org/t/p/w500/nbUL7IsDoqFzer3hUfhFQWnxs1s.jpg",
-    "updatedAt": "2026-12-04T10:59:40.590Z"
+    "updatedAt": "2026-12-05T04:30:21.389Z"
   },
   {
-    "id": "288672",
-    "title": "Pride and Prejudice",
+    "id": "482321",
+    "title": "Ron's Gone Wrong",
+    "type": "movie",
+    "year": "2021",
+    "backdrop": "https://image.tmdb.org/t/p/w500/hzGbPKQ4COhLv5LxMU3MB27rsmI.jpg",
+    "updatedAt": "2026-12-05T04:22:33.516Z"
+  },
+  {
+    "id": "221851",
+    "title": "Marry My Husband",
+    "type": "tv",
+    "season": 1,
+    "episode": 16,
+    "backdrop": "https://image.tmdb.org/t/p/w500/pT0RwjCRAStJxJBaXZ1gSJV7sVN.jpg",
+    "updatedAt": "2026-12-05T04:20:10.164Z"
+  },
+  {
+    "id": "231306",
+    "title": "Exclusive Fairytale",
     "type": "tv",
     "season": 1,
     "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
-    "updatedAt": "2026-12-04T10:55:45.776Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/kOPFlONftux3ve2HiVXlzYz8gQg.jpg",
+    "updatedAt": "2026-12-05T04:14:56.756Z"
   },
   {
-    "id": "429617",
-    "title": "Spider-Man: Far From Home",
-    "type": "movie",
-    "year": "2019",
-    "backdrop": "https://image.tmdb.org/t/p/w500/d5E3qLwmU6TyCHfcya1c6kFJnUQ.jpg",
-    "updatedAt": "2026-12-04T10:52:51.254Z"
-  },
-  {
-    "id": "14544",
-    "title": "Koffee with Karan",
-    "type": "tv",
-    "season": 9,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/h4hRKSbgtn9l7AmD5nph5vlYyJo.jpg",
-    "updatedAt": "2026-12-04T07:46:44.341Z"
-  },
-  {
-    "id": "312359",
-    "title": "Dragon Ball Super: Beerus",
-    "type": "tv",
-    "season": 1,
-    "episode": 4,
-    "backdrop": "https://image.tmdb.org/t/p/w500/ycaeQclsoHdEVLIRZDOLY2oq7E2.jpg",
-    "updatedAt": "2026-12-04T07:44:21.908Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
-    "type": "tv",
-    "season": 20,
-    "episode": 89,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-04T07:42:50.108Z"
-  },
-  {
-    "id": "206285",
-    "title": "Nacho",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2EkVfJlLCns0JD4tgXtymNVvkjr.jpg",
-    "updatedAt": "2026-12-04T07:41:40.988Z"
-  },
-  {
-    "id": "1379537",
-    "title": "The Gallerist",
+    "id": "1489396",
+    "title": "Eetha",
     "type": "movie",
     "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-    "updatedAt": "2026-12-04T07:34:34.117Z"
-  },
-  {
-    "id": "1645554",
-    "title": "Dalimb",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
-    "updatedAt": "2026-12-04T07:32:17.124Z"
-  },
-  {
-    "id": "1402181",
-    "title": "Scene",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
-    "updatedAt": "2026-12-04T07:31:55.260Z"
-  },
-  {
-    "id": "1621552",
-    "title": "Facing El Chapo",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/etFPzmqXZlHDderOCgg3YjQswT1.jpg",
-    "updatedAt": "2026-12-03T17:07:13.446Z"
-  },
-  {
-    "id": "285993",
-    "title": "BLACK TORCH",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/fy1R05K8zCUFmQG6f1Wn4gPwte4.jpg",
-    "updatedAt": "2026-12-03T16:54:50.966Z"
-  },
-  {
-    "id": "291496",
-    "title": "Our Sticky Love",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3Yypc9omHiqUAL46ciYHkyAfjOr.jpg",
-    "updatedAt": "2026-12-03T13:07:48.483Z"
-  },
-  {
-    "id": "781732",
-    "title": "Animal",
-    "type": "movie",
-    "year": "2023",
-    "backdrop": "https://image.tmdb.org/t/p/w500/jZgd1Ryzfqaobb8O0IO428xEwsB.jpg",
-    "updatedAt": "2026-12-03T11:37:21.140Z"
-  },
-  {
-    "id": "205838",
-    "title": "Sex Story: Fifty Shades of Grey",
-    "type": "movie",
-    "year": "2015",
-    "backdrop": "https://image.tmdb.org/t/p/w500/sp578WpKPmaJJ5fIHLVaDpZAy4V.jpg",
-    "updatedAt": "2026-12-03T11:33:49.299Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/oXPQa5s46wjo5kDRt2rQ5Pjev68.jpg",
+    "updatedAt": "2026-12-04T18:10:42.144Z"
   }
 ]
