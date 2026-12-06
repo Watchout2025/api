@@ -1,172 +1,176 @@
 [
   {
-    "id": "258862",
-    "title": "Sacred Jewel",
+    "id": "295509",
+    "title": "The Legend of Kitchen Soldier",
     "type": "tv",
     "season": 1,
-    "episode": 1,
-    "backdrop": "https://image.tmdb.org/t/p/w500/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
-    "updatedAt": "2026-12-06T04:43:32.043Z"
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lBLNtVsPRjnRj8c1VWOrrEB6s5d.jpg",
+    "updatedAt": "2026-12-06T17:04:01.239Z"
   },
   {
-    "id": "247769",
-    "title": "The Great Indian Kapil Show",
+    "id": "207347",
+    "title": "Blue Box",
     "type": "tv",
-    "season": 5,
-    "episode": 11,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cACVBkXIekKwpdjVET7qtGWbC5J.jpg",
-    "updatedAt": "2026-12-06T04:42:02.459Z"
+    "season": 1,
+    "episode": 30,
+    "backdrop": "https://image.tmdb.org/t/p/w500/yLZXf9fghX00SyIfhaoh0x8lUpJ.jpg",
+    "updatedAt": "2026-12-06T17:02:55.528Z"
   },
   {
-    "id": "11436",
-    "title": "Bigg Boss",
+    "id": "95350",
+    "title": "Lanterns",
     "type": "tv",
-    "season": 20,
-    "episode": 91,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-06T04:37:10.629Z"
+    "season": 1,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/jMCAu91V7fsnHNUvabOPMBLaLaj.jpg",
+    "updatedAt": "2026-12-06T17:01:45.944Z"
   },
   {
-    "id": "259909",
-    "title": "Dexter: Resurrection",
+    "id": "275204",
+    "title": "Dhindora",
     "type": "tv",
     "season": 2,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
-    "updatedAt": "2026-12-06T04:36:08.220Z"
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2QsmesFzm5WaP70pRmCbVBzvXDA.jpg",
+    "updatedAt": "2026-12-06T16:58:07.990Z"
   },
   {
-    "id": "505642",
-    "title": "Black Panther: Wakanda Forever",
-    "type": "movie",
-    "year": "2022",
-    "backdrop": "https://image.tmdb.org/t/p/w500/scKJVENxSW3baJiDUP6h3nwcfP0.jpg",
-    "updatedAt": "2026-12-06T04:33:10.083Z"
+    "id": "124364",
+    "title": "FROM",
+    "type": "tv",
+    "season": 4,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
+    "updatedAt": "2026-12-06T16:56:16.840Z"
   },
   {
-    "id": "557",
-    "title": "Spider-Man",
+    "id": "117376",
+    "title": "Vincenzo",
+    "type": "tv",
+    "season": 1,
+    "episode": 19,
+    "backdrop": "https://image.tmdb.org/t/p/w500/cQwu0TKuXXFfPKc5i8nZ0PsgeQC.jpg",
+    "updatedAt": "2026-12-06T16:54:27.327Z"
+  },
+  {
+    "id": "672",
+    "title": "Harry Potter and the Chamber of Secrets",
     "type": "movie",
     "year": "2002",
-    "backdrop": "https://image.tmdb.org/t/p/w500/no2cllXSRA56LPipQnuPlg3RuTL.jpg",
-    "updatedAt": "2026-12-06T04:30:36.979Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/qKymnd9gwdxYuQmdZe2xfXQC16x.jpg",
+    "updatedAt": "2026-12-06T16:51:22.782Z"
   },
   {
-    "id": "286183",
-    "title": "Hollywood Arts",
+    "id": "1367220",
+    "title": "Karuppu",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/vMzOaOzmAneZTFPk6K6Rb7gbKNI.jpg",
+    "updatedAt": "2026-12-06T16:48:45.912Z"
+  },
+  {
+    "id": "1209723",
+    "title": "Yeh Prem Mol Liya",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
+    "updatedAt": "2026-12-06T16:45:41.368Z"
+  },
+  {
+    "id": "256226",
+    "title": "Dear X",
     "type": "tv",
     "season": 1,
     "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/jaZAduAvxdW8kpCVp6CZJQ2FSbr.jpg",
-    "updatedAt": "2026-12-06T04:28:57.467Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/wrP05wyzyrxwsaicfVx7VMqHgEu.jpg",
+    "updatedAt": "2026-12-06T16:45:09.288Z"
   },
   {
-    "id": "68721",
-    "title": "Iron Man 3",
-    "type": "movie",
-    "year": "2013",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rIUa56zPJ7RmkxvWAQGL8x86G6j.jpg",
-    "updatedAt": "2026-12-06T04:26:14.923Z"
+    "id": "101352",
+    "title": "Panchayat",
+    "type": "tv",
+    "season": 5,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
+    "updatedAt": "2026-12-06T16:42:59.744Z"
   },
   {
-    "id": "1543469",
-    "title": "Heartland",
+    "id": "1022453",
+    "title": "The Rajasaab",
     "type": "movie",
     "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/d1d6prv2fZFr44uqKUMLjQzKRjx.jpg",
-    "updatedAt": "2026-12-06T04:24:09.956Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/kCwmLYy9ZMto1eMH8BI9KcVVIH2.jpg",
+    "updatedAt": "2026-12-06T16:40:17.559Z"
   },
   {
-    "id": "325294",
-    "title": "Popular Serizawa Acts Weird Around Me",
+    "id": "331932",
+    "title": "Ali Baba Aur 40 Bhoot",
     "type": "tv",
     "season": 1,
-    "episode": 11,
-    "backdrop": "https://image.tmdb.org/t/p/w500/gXw9z8snzb4GN3In3JRqPyeFOs6.jpg",
-    "updatedAt": "2026-12-06T04:22:24.363Z"
+    "episode": 32,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3gcA80UNEO6pAgpTUf7RFS13KPa.jpg",
+    "updatedAt": "2026-12-06T16:39:04.815Z"
   },
   {
-    "id": "1375646",
-    "title": "Colony",
+    "id": "313172",
+    "title": "Chumbak",
+    "type": "tv",
+    "season": 1,
+    "episode": 16,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
+    "updatedAt": "2026-12-06T16:36:28.553Z"
+  },
+  {
+    "id": "1930",
+    "title": "The Amazing Spider-Man",
     "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/mXhgb6WzczIJPOJSlY2hhUZuwc7.jpg",
-    "updatedAt": "2026-12-06T04:17:57.724Z"
+    "year": "2012",
+    "backdrop": "https://image.tmdb.org/t/p/w500/4QpbZFAQryrgWwjSorYD7OlYf21.jpg",
+    "updatedAt": "2026-12-06T16:30:30.319Z"
   },
   {
-    "id": "37710",
-    "title": "The Tourist",
+    "id": "159824",
+    "title": "Hotel Transylvania 2",
     "type": "movie",
-    "year": "2010",
-    "backdrop": "https://image.tmdb.org/t/p/w500/86lWtqSfALMkggEnhFcpdcWmkWN.jpg",
-    "updatedAt": "2026-12-06T04:15:37.459Z"
+    "year": "2015",
+    "backdrop": "https://image.tmdb.org/t/p/w500/ecVgXtj2eK79DIpPonhTsIm0hJf.jpg",
+    "updatedAt": "2026-12-06T16:27:16.849Z"
   },
   {
-    "id": "200709",
-    "title": "Weak Hero",
+    "id": "31910",
+    "title": "Naruto Shippūden",
+    "type": "tv",
+    "season": 18,
+    "episode": 390,
+    "backdrop": "https://image.tmdb.org/t/p/w500/iIqND8Ll1y7FJQ1uyAQL8mGbDgU.jpg",
+    "updatedAt": "2026-12-06T16:22:52.704Z"
+  },
+  {
+    "id": "285147",
+    "title": "Shaque: Trust No One",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/uBk4ho8aHGnAG5zNX182mGMeAeZ.jpg",
+    "updatedAt": "2026-12-06T16:19:09.386Z"
+  },
+  {
+    "id": "262838",
+    "title": "India's Got Latent",
     "type": "tv",
     "season": 2,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2Zx455jE4wHTDeZcZuAfElbsH07.jpg",
-    "updatedAt": "2026-12-06T04:06:57.380Z"
+    "episode": 9,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lhukQjNRaUXxZGdGGWNZvSU4qfq.jpg",
+    "updatedAt": "2026-12-06T16:17:24.128Z"
   },
   {
-    "id": "1283515",
-    "title": "Verity",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/wwOBQNOhQgYPBMBKRjbtLX27V2v.jpg",
-    "updatedAt": "2026-12-06T04:02:32.868Z"
-  },
-  {
-    "id": "289517",
-    "title": "Dead-End Job",
+    "id": "233732",
+    "title": "All the Love Our Hearts Carry",
     "type": "tv",
     "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/y0H5sosH9JCm8pgTFFIrnKKHFq4.jpg",
-    "updatedAt": "2026-12-06T03:52:23.435Z"
-  },
-  {
-    "id": "1273221",
-    "title": "Scary Movie",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rrSj6tJqCNtPe5Yhmt7mr1rASxM.jpg",
-    "updatedAt": "2026-12-06T03:50:43.884Z"
-  },
-  {
-    "id": "1771",
-    "title": "Captain America: The First Avenger",
-    "type": "movie",
-    "year": "2011",
-    "backdrop": "https://image.tmdb.org/t/p/w500/89AW01kPjrDMBiDHMucHgi6IknO.jpg",
-    "updatedAt": "2026-12-06T03:43:56.619Z"
-  },
-  {
-    "id": "262828",
-    "title": "Crushology 101",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/bNqDQfKzvNHigmWXzM06AgsClNM.jpg",
-    "updatedAt": "2026-12-06T03:42:43.524Z"
-  },
-  {
-    "id": "108978",
-    "title": "Reacher",
-    "type": "tv",
-    "season": 2,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/xbp1pmJ8k6ldUHL8rJaceVSOWjk.jpg",
-    "updatedAt": "2026-12-06T03:34:51.469Z"
-  },
-  {
-    "id": "1400940",
-    "title": "Clayface",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
-    "updatedAt": "2026-12-06T03:32:37.939Z"
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+    "updatedAt": "2026-12-06T16:11:19.121Z"
   }
 ]
