@@ -1,5 +1,86 @@
 [
   {
+    "id": "11436",
+    "title": "Bigg Boss",
+    "type": "tv",
+    "season": 20,
+    "episode": 92,
+    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
+    "updatedAt": "2026-12-07T04:57:52.494Z"
+  },
+  {
+    "id": "258862",
+    "title": "Sacred Jewel",
+    "type": "tv",
+    "season": 1,
+    "episode": 2,
+    "backdrop": "https://image.tmdb.org/t/p/w500/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
+    "updatedAt": "2026-12-07T04:57:16.166Z"
+  },
+  {
+    "id": "307478",
+    "title": "The Perfect Lie",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/rYRlpL4vgCqk6pmNNqGkMtTxI4y.jpg",
+    "updatedAt": "2026-12-07T04:56:21.273Z"
+  },
+  {
+    "id": "8426",
+    "title": "MTV Roadies",
+    "type": "tv",
+    "season": 21,
+    "episode": 16,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2kEe8kiXc0cJUdmwIjnhXwxIEPL.jpg",
+    "updatedAt": "2026-12-07T04:54:18.518Z"
+  },
+  {
+    "id": "328010",
+    "title": "Devils' Crest",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/jiAf1Dg88yDyk239SJ7nNnVWGWi.jpg",
+    "updatedAt": "2026-12-07T04:51:31.038Z"
+  },
+  {
+    "id": "303060",
+    "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/dKkprfHrf7kUrJEvulublDIgBHt.jpg",
+    "updatedAt": "2026-12-07T04:49:21.358Z"
+  },
+  {
+    "id": "324502",
+    "title": "Overgeared",
+    "type": "tv",
+    "season": 1,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lGQcgSV9pplIduzSwXctUKAkt9L.jpg",
+    "updatedAt": "2026-12-07T04:44:12.558Z"
+  },
+  {
+    "id": "283428",
+    "title": "The Ramparts of Ice",
+    "type": "tv",
+    "season": 1,
+    "episode": 24,
+    "backdrop": "https://image.tmdb.org/t/p/w500/8Oh5v6xltWdVgt9Vt465qbLXatM.jpg",
+    "updatedAt": "2026-12-07T04:42:45.398Z"
+  },
+  {
+    "id": "320909",
+    "title": "Firefly Wedding",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/6skizQ7ljYdT8lW7ylqaBsmOY5D.jpg",
+    "updatedAt": "2026-12-07T04:39:51.166Z"
+  },
+  {
     "id": "295509",
     "title": "The Legend of Kitchen Soldier",
     "type": "tv",
@@ -94,83 +175,5 @@
     "episode": 8,
     "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
     "updatedAt": "2026-12-06T16:42:59.744Z"
-  },
-  {
-    "id": "1022453",
-    "title": "The Rajasaab",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/kCwmLYy9ZMto1eMH8BI9KcVVIH2.jpg",
-    "updatedAt": "2026-12-06T16:40:17.559Z"
-  },
-  {
-    "id": "331932",
-    "title": "Ali Baba Aur 40 Bhoot",
-    "type": "tv",
-    "season": 1,
-    "episode": 32,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3gcA80UNEO6pAgpTUf7RFS13KPa.jpg",
-    "updatedAt": "2026-12-06T16:39:04.815Z"
-  },
-  {
-    "id": "313172",
-    "title": "Chumbak",
-    "type": "tv",
-    "season": 1,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
-    "updatedAt": "2026-12-06T16:36:28.553Z"
-  },
-  {
-    "id": "1930",
-    "title": "The Amazing Spider-Man",
-    "type": "movie",
-    "year": "2012",
-    "backdrop": "https://image.tmdb.org/t/p/w500/4QpbZFAQryrgWwjSorYD7OlYf21.jpg",
-    "updatedAt": "2026-12-06T16:30:30.319Z"
-  },
-  {
-    "id": "159824",
-    "title": "Hotel Transylvania 2",
-    "type": "movie",
-    "year": "2015",
-    "backdrop": "https://image.tmdb.org/t/p/w500/ecVgXtj2eK79DIpPonhTsIm0hJf.jpg",
-    "updatedAt": "2026-12-06T16:27:16.849Z"
-  },
-  {
-    "id": "31910",
-    "title": "Naruto Shippūden",
-    "type": "tv",
-    "season": 18,
-    "episode": 390,
-    "backdrop": "https://image.tmdb.org/t/p/w500/iIqND8Ll1y7FJQ1uyAQL8mGbDgU.jpg",
-    "updatedAt": "2026-12-06T16:22:52.704Z"
-  },
-  {
-    "id": "285147",
-    "title": "Shaque: Trust No One",
-    "type": "tv",
-    "season": 1,
-    "episode": 7,
-    "backdrop": "https://image.tmdb.org/t/p/w500/uBk4ho8aHGnAG5zNX182mGMeAeZ.jpg",
-    "updatedAt": "2026-12-06T16:19:09.386Z"
-  },
-  {
-    "id": "262838",
-    "title": "India's Got Latent",
-    "type": "tv",
-    "season": 2,
-    "episode": 9,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lhukQjNRaUXxZGdGGWNZvSU4qfq.jpg",
-    "updatedAt": "2026-12-06T16:17:24.128Z"
-  },
-  {
-    "id": "233732",
-    "title": "All the Love Our Hearts Carry",
-    "type": "tv",
-    "season": 1,
-    "episode": 7,
-    "backdrop": "https://image.tmdb.org/t/p/w500/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
-    "updatedAt": "2026-12-06T16:11:19.121Z"
   }
 ]
