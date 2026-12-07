@@ -1,5 +1,108 @@
 [
   {
+    "id": "85077",
+    "title": "The Chosen",
+    "type": "tv",
+    "season": 6,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
+    "updatedAt": "2026-12-07T15:17:52.628Z"
+  },
+  {
+    "id": "259771",
+    "title": "You Are My Lover Friend",
+    "type": "tv",
+    "season": 1,
+    "episode": 30,
+    "backdrop": "https://image.tmdb.org/t/p/w500/f1VTOC6A8oWr1V9pyhFBCMO5bPY.jpg",
+    "updatedAt": "2026-12-07T15:14:14.139Z"
+  },
+  {
+    "id": "36658",
+    "title": "X2",
+    "type": "movie",
+    "year": "2003",
+    "backdrop": "https://image.tmdb.org/t/p/w500/xJuGaRUhrNf6qG5Z5lda0iyDWkT.jpg",
+    "updatedAt": "2026-12-07T11:18:13.064Z"
+  },
+  {
+    "id": "36657",
+    "title": "X-Men",
+    "type": "movie",
+    "year": "2000",
+    "backdrop": "https://image.tmdb.org/t/p/w500/u4gOTZLplCbP3IgcYcZ7e1zgOAo.jpg",
+    "updatedAt": "2026-12-07T11:16:09.177Z"
+  },
+  {
+    "id": "1368337",
+    "title": "The Odyssey",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
+    "updatedAt": "2026-12-07T09:37:50.058Z"
+  },
+  {
+    "id": "101352",
+    "title": "Panchayat",
+    "type": "tv",
+    "season": 5,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
+    "updatedAt": "2026-12-07T09:03:02.380Z"
+  },
+  {
+    "id": "228689",
+    "title": "Genie, Make a Wish",
+    "type": "tv",
+    "season": 1,
+    "episode": 11,
+    "backdrop": "https://image.tmdb.org/t/p/w500/941Ar9Mc8F9stDJSkmaqRPNFSEV.jpg",
+    "updatedAt": "2026-12-07T05:42:55.558Z"
+  },
+  {
+    "id": "297222",
+    "title": "PK",
+    "type": "movie",
+    "year": "2014",
+    "backdrop": "https://image.tmdb.org/t/p/w500/b4xPTCQKHrfCvzpW62HoatKhzSu.jpg",
+    "updatedAt": "2026-12-07T05:39:33.598Z"
+  },
+  {
+    "id": "111739",
+    "title": "Professional Single",
+    "type": "tv",
+    "season": 1,
+    "episode": 24,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lDCuhXaE8FR8Jqb0iT4KhBxmwU0.jpg",
+    "updatedAt": "2026-12-07T05:32:10.645Z"
+  },
+  {
+    "id": "310209",
+    "title": "Nine to Six",
+    "type": "tv",
+    "season": 1,
+    "episode": 4,
+    "backdrop": "https://image.tmdb.org/t/p/w500/9TVdc92eyL2R93dnKV0Ah7LOXw2.jpg",
+    "updatedAt": "2026-12-07T05:23:41.374Z"
+  },
+  {
+    "id": "285838",
+    "title": "If Wishes Could Kill",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/zV9WYOfFr4MAnzXXD8PR5J6JnN3.jpg",
+    "updatedAt": "2026-12-07T05:19:03.550Z"
+  },
+  {
+    "id": "4513",
+    "title": "30 Days of Night",
+    "type": "movie",
+    "year": "2007",
+    "backdrop": "https://image.tmdb.org/t/p/w500/qvhVxzYgfJTD33XbHlMAhSLT1Yj.jpg",
+    "updatedAt": "2026-12-07T05:17:17.686Z"
+  },
+  {
     "id": "11436",
     "title": "Bigg Boss",
     "type": "tv",
@@ -70,110 +173,5 @@
     "episode": 24,
     "backdrop": "https://image.tmdb.org/t/p/w500/8Oh5v6xltWdVgt9Vt465qbLXatM.jpg",
     "updatedAt": "2026-12-07T04:42:45.398Z"
-  },
-  {
-    "id": "320909",
-    "title": "Firefly Wedding",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/6skizQ7ljYdT8lW7ylqaBsmOY5D.jpg",
-    "updatedAt": "2026-12-07T04:39:51.166Z"
-  },
-  {
-    "id": "295509",
-    "title": "The Legend of Kitchen Soldier",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lBLNtVsPRjnRj8c1VWOrrEB6s5d.jpg",
-    "updatedAt": "2026-12-06T17:04:01.239Z"
-  },
-  {
-    "id": "207347",
-    "title": "Blue Box",
-    "type": "tv",
-    "season": 1,
-    "episode": 30,
-    "backdrop": "https://image.tmdb.org/t/p/w500/yLZXf9fghX00SyIfhaoh0x8lUpJ.jpg",
-    "updatedAt": "2026-12-06T17:02:55.528Z"
-  },
-  {
-    "id": "95350",
-    "title": "Lanterns",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/jMCAu91V7fsnHNUvabOPMBLaLaj.jpg",
-    "updatedAt": "2026-12-06T17:01:45.944Z"
-  },
-  {
-    "id": "275204",
-    "title": "Dhindora",
-    "type": "tv",
-    "season": 2,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2QsmesFzm5WaP70pRmCbVBzvXDA.jpg",
-    "updatedAt": "2026-12-06T16:58:07.990Z"
-  },
-  {
-    "id": "124364",
-    "title": "FROM",
-    "type": "tv",
-    "season": 4,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
-    "updatedAt": "2026-12-06T16:56:16.840Z"
-  },
-  {
-    "id": "117376",
-    "title": "Vincenzo",
-    "type": "tv",
-    "season": 1,
-    "episode": 19,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cQwu0TKuXXFfPKc5i8nZ0PsgeQC.jpg",
-    "updatedAt": "2026-12-06T16:54:27.327Z"
-  },
-  {
-    "id": "672",
-    "title": "Harry Potter and the Chamber of Secrets",
-    "type": "movie",
-    "year": "2002",
-    "backdrop": "https://image.tmdb.org/t/p/w500/qKymnd9gwdxYuQmdZe2xfXQC16x.jpg",
-    "updatedAt": "2026-12-06T16:51:22.782Z"
-  },
-  {
-    "id": "1367220",
-    "title": "Karuppu",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/vMzOaOzmAneZTFPk6K6Rb7gbKNI.jpg",
-    "updatedAt": "2026-12-06T16:48:45.912Z"
-  },
-  {
-    "id": "1209723",
-    "title": "Yeh Prem Mol Liya",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
-    "updatedAt": "2026-12-06T16:45:41.368Z"
-  },
-  {
-    "id": "256226",
-    "title": "Dear X",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/wrP05wyzyrxwsaicfVx7VMqHgEu.jpg",
-    "updatedAt": "2026-12-06T16:45:09.288Z"
-  },
-  {
-    "id": "101352",
-    "title": "Panchayat",
-    "type": "tv",
-    "season": 5,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
-    "updatedAt": "2026-12-06T16:42:59.744Z"
   }
 ]
