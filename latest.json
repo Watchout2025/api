@@ -1,37 +1,152 @@
 [
   {
+    "id": "279388",
+    "title": "Pursuit of Jade",
+    "type": "tv",
+    "season": 1,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/yFOHbKXwDMnxBVgz78vOzqI1Ock.jpg",
+    "updatedAt": "2026-12-10T04:26:15.772Z"
+  },
+  {
+    "id": "156716",
+    "title": "Heeramandi: The Diamond Bazaar",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/auhAYk9RbGLBvoIK8sTBqWpcxn5.jpg",
+    "updatedAt": "2026-12-10T04:21:02.795Z"
+  },
+  {
     "id": "85077",
     "title": "The Chosen",
     "type": "tv",
     "season": 6,
     "episode": 6,
     "backdrop": "https://image.tmdb.org/t/p/w500/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
-    "updatedAt": "2026-12-07T15:17:52.628Z"
+    "updatedAt": "2026-12-10T04:18:17.005Z"
   },
   {
-    "id": "259771",
-    "title": "You Are My Lover Friend",
+    "id": "91314",
+    "title": "Transformers: Age of Extinction",
+    "type": "movie",
+    "year": "2014",
+    "backdrop": "https://image.tmdb.org/t/p/w500/wnYaT3SmpDGC6jvb10zY7wCWS9o.jpg",
+    "updatedAt": "2026-12-10T04:13:58.714Z"
+  },
+  {
+    "id": "453395",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "type": "movie",
+    "year": "2022",
+    "backdrop": "https://image.tmdb.org/t/p/w500/shDYfjtNFyZmf7uZNtOLaI6iJXM.jpg",
+    "updatedAt": "2026-12-10T04:12:50.410Z"
+  },
+  {
+    "id": "126035",
+    "title": "Nevertheless,",
     "type": "tv",
     "season": 1,
-    "episode": 30,
-    "backdrop": "https://image.tmdb.org/t/p/w500/f1VTOC6A8oWr1V9pyhFBCMO5bPY.jpg",
-    "updatedAt": "2026-12-07T15:14:14.139Z"
+    "episode": 2,
+    "backdrop": "https://image.tmdb.org/t/p/w500/cPLtnxTlFpCIyH6AkGNuGCluvY1.jpg",
+    "updatedAt": "2026-12-10T04:08:40.507Z"
   },
   {
-    "id": "36658",
-    "title": "X2",
-    "type": "movie",
-    "year": "2003",
-    "backdrop": "https://image.tmdb.org/t/p/w500/xJuGaRUhrNf6qG5Z5lda0iyDWkT.jpg",
-    "updatedAt": "2026-12-07T11:18:13.064Z"
+    "id": "34307",
+    "title": "Shameless",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/xWjcrAh2DBGTdJoFcjkLhkMgHXR.jpg",
+    "updatedAt": "2026-12-10T04:05:53.924Z"
   },
   {
-    "id": "36657",
-    "title": "X-Men",
+    "id": "278573",
+    "title": "Perfect Crown",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/d8IFxohKbDx3vuA9zty251zdfse.jpg",
+    "updatedAt": "2026-12-10T04:04:03.258Z"
+  },
+  {
+    "id": "1616687",
+    "title": "Never Surrender",
     "type": "movie",
-    "year": "2000",
-    "backdrop": "https://image.tmdb.org/t/p/w500/u4gOTZLplCbP3IgcYcZ7e1zgOAo.jpg",
-    "updatedAt": "2026-12-07T11:16:09.177Z"
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/rYJ0J1m12qu0bUNoqwYsdzm3mR3.jpg",
+    "updatedAt": "2026-12-10T04:03:22.482Z"
+  },
+  {
+    "id": "154825",
+    "title": "Business Proposal",
+    "type": "tv",
+    "season": 1,
+    "episode": 11,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3ARq4Fmu6xApIdv5LmKO7W6Zf4R.jpg",
+    "updatedAt": "2026-12-10T04:01:39.378Z"
+  },
+  {
+    "id": "250670",
+    "title": "Maxton Hall – The World Between Us",
+    "type": "tv",
+    "season": 3,
+    "episode": 2,
+    "backdrop": "https://image.tmdb.org/t/p/w500/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
+    "updatedAt": "2026-12-10T03:57:13.706Z"
+  },
+  {
+    "id": "781732",
+    "title": "Animal",
+    "type": "movie",
+    "year": "2023",
+    "backdrop": "https://image.tmdb.org/t/p/w500/jZgd1Ryzfqaobb8O0IO428xEwsB.jpg",
+    "updatedAt": "2026-12-10T03:55:21.426Z"
+  },
+  {
+    "id": "230915",
+    "title": "Khemjira",
+    "type": "tv",
+    "season": 1,
+    "episode": 12,
+    "backdrop": "https://image.tmdb.org/t/p/w500/kIZOgzlSQ5tbbWq6ssvpbYpprXf.jpg",
+    "updatedAt": "2026-12-10T03:53:40.586Z"
+  },
+  {
+    "id": "289423",
+    "title": "Take Charge of My Heart",
+    "type": "tv",
+    "season": 1,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/6NAy0c79IPyT4AE4gzD7n4iZ3FR.jpg",
+    "updatedAt": "2026-12-10T03:50:42.938Z"
+  },
+  {
+    "id": "317314",
+    "title": "Ash",
+    "type": "tv",
+    "season": 1,
+    "episode": 9,
+    "backdrop": "https://image.tmdb.org/t/p/w500/k1IZq7CnvBL3p8AgcCzoFXITwJf.jpg",
+    "updatedAt": "2026-12-10T03:48:57.401Z"
+  },
+  {
+    "id": "292742",
+    "title": "S.W.A.T. Exiles",
+    "type": "tv",
+    "season": 1,
+    "episode": 2,
+    "backdrop": "https://image.tmdb.org/t/p/w500/sJmUIIljRkbi5A3LO1P51Lpl0Qi.jpg",
+    "updatedAt": "2026-12-10T03:40:48.561Z"
+  },
+  {
+    "id": "299952",
+    "title": "The Early Spring",
+    "type": "tv",
+    "season": 1,
+    "episode": 24,
+    "backdrop": "https://image.tmdb.org/t/p/w500/q1VfrW33zJYUayakX2S8dWjadRy.jpg",
+    "updatedAt": "2026-12-10T03:33:23.913Z"
   },
   {
     "id": "1368337",
@@ -39,139 +154,23 @@
     "type": "movie",
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-    "updatedAt": "2026-12-07T09:37:50.058Z"
+    "updatedAt": "2026-12-10T03:27:32.407Z"
   },
   {
-    "id": "101352",
-    "title": "Panchayat",
+    "id": "1462597",
+    "title": "The Luminous Life",
+    "type": "movie",
+    "year": "2025",
+    "backdrop": "https://image.tmdb.org/t/p/w500/rvmIon70KX1FFx4hQnYWqgM5okM.jpg",
+    "updatedAt": "2026-12-09T16:23:19.435Z"
+  },
+  {
+    "id": "70523",
+    "title": "Dark",
     "type": "tv",
-    "season": 5,
+    "season": 3,
     "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
-    "updatedAt": "2026-12-07T09:03:02.380Z"
-  },
-  {
-    "id": "228689",
-    "title": "Genie, Make a Wish",
-    "type": "tv",
-    "season": 1,
-    "episode": 11,
-    "backdrop": "https://image.tmdb.org/t/p/w500/941Ar9Mc8F9stDJSkmaqRPNFSEV.jpg",
-    "updatedAt": "2026-12-07T05:42:55.558Z"
-  },
-  {
-    "id": "297222",
-    "title": "PK",
-    "type": "movie",
-    "year": "2014",
-    "backdrop": "https://image.tmdb.org/t/p/w500/b4xPTCQKHrfCvzpW62HoatKhzSu.jpg",
-    "updatedAt": "2026-12-07T05:39:33.598Z"
-  },
-  {
-    "id": "111739",
-    "title": "Professional Single",
-    "type": "tv",
-    "season": 1,
-    "episode": 24,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lDCuhXaE8FR8Jqb0iT4KhBxmwU0.jpg",
-    "updatedAt": "2026-12-07T05:32:10.645Z"
-  },
-  {
-    "id": "310209",
-    "title": "Nine to Six",
-    "type": "tv",
-    "season": 1,
-    "episode": 4,
-    "backdrop": "https://image.tmdb.org/t/p/w500/9TVdc92eyL2R93dnKV0Ah7LOXw2.jpg",
-    "updatedAt": "2026-12-07T05:23:41.374Z"
-  },
-  {
-    "id": "285838",
-    "title": "If Wishes Could Kill",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/zV9WYOfFr4MAnzXXD8PR5J6JnN3.jpg",
-    "updatedAt": "2026-12-07T05:19:03.550Z"
-  },
-  {
-    "id": "4513",
-    "title": "30 Days of Night",
-    "type": "movie",
-    "year": "2007",
-    "backdrop": "https://image.tmdb.org/t/p/w500/qvhVxzYgfJTD33XbHlMAhSLT1Yj.jpg",
-    "updatedAt": "2026-12-07T05:17:17.686Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
-    "type": "tv",
-    "season": 20,
-    "episode": 92,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-07T04:57:52.494Z"
-  },
-  {
-    "id": "258862",
-    "title": "Sacred Jewel",
-    "type": "tv",
-    "season": 1,
-    "episode": 2,
-    "backdrop": "https://image.tmdb.org/t/p/w500/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
-    "updatedAt": "2026-12-07T04:57:16.166Z"
-  },
-  {
-    "id": "307478",
-    "title": "The Perfect Lie",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/rYRlpL4vgCqk6pmNNqGkMtTxI4y.jpg",
-    "updatedAt": "2026-12-07T04:56:21.273Z"
-  },
-  {
-    "id": "8426",
-    "title": "MTV Roadies",
-    "type": "tv",
-    "season": 21,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2kEe8kiXc0cJUdmwIjnhXwxIEPL.jpg",
-    "updatedAt": "2026-12-07T04:54:18.518Z"
-  },
-  {
-    "id": "328010",
-    "title": "Devils' Crest",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/jiAf1Dg88yDyk239SJ7nNnVWGWi.jpg",
-    "updatedAt": "2026-12-07T04:51:31.038Z"
-  },
-  {
-    "id": "303060",
-    "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-    "type": "tv",
-    "season": 1,
-    "episode": 6,
-    "backdrop": "https://image.tmdb.org/t/p/w500/dKkprfHrf7kUrJEvulublDIgBHt.jpg",
-    "updatedAt": "2026-12-07T04:49:21.358Z"
-  },
-  {
-    "id": "324502",
-    "title": "Overgeared",
-    "type": "tv",
-    "season": 1,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lGQcgSV9pplIduzSwXctUKAkt9L.jpg",
-    "updatedAt": "2026-12-07T04:44:12.558Z"
-  },
-  {
-    "id": "283428",
-    "title": "The Ramparts of Ice",
-    "type": "tv",
-    "season": 1,
-    "episode": 24,
-    "backdrop": "https://image.tmdb.org/t/p/w500/8Oh5v6xltWdVgt9Vt465qbLXatM.jpg",
-    "updatedAt": "2026-12-07T04:42:45.398Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/xWp8VB2Bt6mvVTTSXt0kFRy0A9b.jpg",
+    "updatedAt": "2026-12-09T16:22:47.228Z"
   }
 ]
