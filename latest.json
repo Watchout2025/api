@@ -1,5 +1,97 @@
 [
   {
+    "id": "312359",
+    "title": "Dragon Ball Super: Beerus",
+    "type": "tv",
+    "season": 1,
+    "episode": 5,
+    "backdrop": "https://image.tmdb.org/t/p/w500/ycaeQclsoHdEVLIRZDOLY2oq7E2.jpg",
+    "updatedAt": "2026-12-10T17:55:55.404Z"
+  },
+  {
+    "id": "331932",
+    "title": "Ali Baba Aur 40 Bhoot",
+    "type": "tv",
+    "season": 1,
+    "episode": 40,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3gcA80UNEO6pAgpTUf7RFS13KPa.jpg",
+    "updatedAt": "2026-12-10T17:55:27.844Z"
+  },
+  {
+    "id": "858035",
+    "title": "Klara and the Sun",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/my1WeGIy3QLhUkJivoTat9WvM0t.jpg",
+    "updatedAt": "2026-12-10T17:52:04.981Z"
+  },
+  {
+    "id": "1422119",
+    "title": "I Really Love My Husband",
+    "type": "movie",
+    "year": "2025",
+    "backdrop": "https://image.tmdb.org/t/p/w500/4CGzSChYf7NfAInAp6mu4pRbzsw.jpg",
+    "updatedAt": "2026-12-10T17:51:15.341Z"
+  },
+  {
+    "id": "1733518",
+    "title": "Bouma",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
+    "updatedAt": "2026-12-10T17:50:08.475Z"
+  },
+  {
+    "id": "1437511",
+    "title": "How to Rob a Bank",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+    "updatedAt": "2026-12-10T17:48:55.419Z"
+  },
+  {
+    "id": "301412",
+    "title": "Dream to You",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/uG9ufzdzn5dQWlpsFHQWNKLSpsM.jpg",
+    "updatedAt": "2026-12-10T10:38:59.563Z"
+  },
+  {
+    "id": "862",
+    "title": "Toy Story",
+    "type": "movie",
+    "year": "1995",
+    "backdrop": "https://image.tmdb.org/t/p/w500/HAL8AHcfFB8QRcRpFi5DCyR0i8.jpg",
+    "updatedAt": "2026-12-10T10:30:18.002Z"
+  },
+  {
+    "id": "1375646",
+    "title": "Colony",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/mXhgb6WzczIJPOJSlY2hhUZuwc7.jpg",
+    "updatedAt": "2026-12-10T10:29:00.481Z"
+  },
+  {
+    "id": "288672",
+    "title": "Pride and Prejudice",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
+    "updatedAt": "2026-12-10T10:27:34.514Z"
+  },
+  {
+    "id": "1402181",
+    "title": "Scene",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/jrS8H3jELH7LBXNzFT3mWJvSDpS.jpg",
+    "updatedAt": "2026-12-10T10:24:37.826Z"
+  },
+  {
     "id": "279388",
     "title": "Pursuit of Jade",
     "type": "tv",
@@ -76,101 +168,5 @@
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/rYJ0J1m12qu0bUNoqwYsdzm3mR3.jpg",
     "updatedAt": "2026-12-10T04:03:22.482Z"
-  },
-  {
-    "id": "154825",
-    "title": "Business Proposal",
-    "type": "tv",
-    "season": 1,
-    "episode": 11,
-    "backdrop": "https://image.tmdb.org/t/p/w500/3ARq4Fmu6xApIdv5LmKO7W6Zf4R.jpg",
-    "updatedAt": "2026-12-10T04:01:39.378Z"
-  },
-  {
-    "id": "250670",
-    "title": "Maxton Hall – The World Between Us",
-    "type": "tv",
-    "season": 3,
-    "episode": 2,
-    "backdrop": "https://image.tmdb.org/t/p/w500/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
-    "updatedAt": "2026-12-10T03:57:13.706Z"
-  },
-  {
-    "id": "781732",
-    "title": "Animal",
-    "type": "movie",
-    "year": "2023",
-    "backdrop": "https://image.tmdb.org/t/p/w500/jZgd1Ryzfqaobb8O0IO428xEwsB.jpg",
-    "updatedAt": "2026-12-10T03:55:21.426Z"
-  },
-  {
-    "id": "230915",
-    "title": "Khemjira",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/kIZOgzlSQ5tbbWq6ssvpbYpprXf.jpg",
-    "updatedAt": "2026-12-10T03:53:40.586Z"
-  },
-  {
-    "id": "289423",
-    "title": "Take Charge of My Heart",
-    "type": "tv",
-    "season": 1,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/6NAy0c79IPyT4AE4gzD7n4iZ3FR.jpg",
-    "updatedAt": "2026-12-10T03:50:42.938Z"
-  },
-  {
-    "id": "317314",
-    "title": "Ash",
-    "type": "tv",
-    "season": 1,
-    "episode": 9,
-    "backdrop": "https://image.tmdb.org/t/p/w500/k1IZq7CnvBL3p8AgcCzoFXITwJf.jpg",
-    "updatedAt": "2026-12-10T03:48:57.401Z"
-  },
-  {
-    "id": "292742",
-    "title": "S.W.A.T. Exiles",
-    "type": "tv",
-    "season": 1,
-    "episode": 2,
-    "backdrop": "https://image.tmdb.org/t/p/w500/sJmUIIljRkbi5A3LO1P51Lpl0Qi.jpg",
-    "updatedAt": "2026-12-10T03:40:48.561Z"
-  },
-  {
-    "id": "299952",
-    "title": "The Early Spring",
-    "type": "tv",
-    "season": 1,
-    "episode": 24,
-    "backdrop": "https://image.tmdb.org/t/p/w500/q1VfrW33zJYUayakX2S8dWjadRy.jpg",
-    "updatedAt": "2026-12-10T03:33:23.913Z"
-  },
-  {
-    "id": "1368337",
-    "title": "The Odyssey",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-    "updatedAt": "2026-12-10T03:27:32.407Z"
-  },
-  {
-    "id": "1462597",
-    "title": "The Luminous Life",
-    "type": "movie",
-    "year": "2025",
-    "backdrop": "https://image.tmdb.org/t/p/w500/rvmIon70KX1FFx4hQnYWqgM5okM.jpg",
-    "updatedAt": "2026-12-09T16:23:19.435Z"
-  },
-  {
-    "id": "70523",
-    "title": "Dark",
-    "type": "tv",
-    "season": 3,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/xWp8VB2Bt6mvVTTSXt0kFRy0A9b.jpg",
-    "updatedAt": "2026-12-09T16:22:47.228Z"
   }
 ]
