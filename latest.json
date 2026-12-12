@@ -1,5 +1,73 @@
 [
   {
+    "id": "237338",
+    "title": "High School Frenemy",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/gowdPpPw2oFde8XaVR03ijeDGZ9.jpg",
+    "updatedAt": "2026-12-12T03:26:33.858Z"
+  },
+  {
+    "id": "110316",
+    "title": "Alice in Borderland",
+    "type": "tv",
+    "season": 1,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/i6vV0LDMnyFFT3yBysMHvpWEZor.jpg",
+    "updatedAt": "2026-12-12T02:44:00.152Z"
+  },
+  {
+    "id": "307853",
+    "title": "Sunshine through the Rain",
+    "type": "tv",
+    "season": 1,
+    "episode": 1,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3d0tcjjfbL710Tj0BkypXpXdKVR.jpg",
+    "updatedAt": "2026-12-12T02:33:03.217Z"
+  },
+  {
+    "id": "1368337",
+    "title": "The Odyssey",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
+    "updatedAt": "2026-12-12T02:31:36.655Z"
+  },
+  {
+    "id": "124364",
+    "title": "FROM",
+    "type": "tv",
+    "season": 4,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
+    "updatedAt": "2026-12-12T02:25:47.527Z"
+  },
+  {
+    "id": "1451944",
+    "title": "Lust Stories 3",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/y8esSJgofbabLZF64Go7mG9Q0Vb.jpg",
+    "updatedAt": "2026-12-12T02:18:00.423Z"
+  },
+  {
+    "id": "693134",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "year": "2024",
+    "backdrop": "https://image.tmdb.org/t/p/w500/8U6ww9eHilD88wmU3CDF4ANmRmH.jpg",
+    "updatedAt": "2026-12-11T18:47:05.607Z"
+  },
+  {
+    "id": "1239134",
+    "title": "Bhooth Bangla",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/A2tzVTVtnTvpji96IZmleN78KKv.jpg",
+    "updatedAt": "2026-12-11T18:08:16.580Z"
+  },
+  {
     "id": "338211",
     "title": "Love Game with My Enemy",
     "type": "tv",
@@ -98,76 +166,5 @@
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
     "updatedAt": "2026-12-11T07:03:18.461Z"
-  },
-  {
-    "id": "1081010",
-    "title": "Prahaar: The Untold Story of Ujjwal Nikam",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/8S2DXdKY23wfYq4v0awYXov4c8g.jpg",
-    "updatedAt": "2026-12-11T07:01:47.480Z"
-  },
-  {
-    "id": "270603",
-    "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "type": "tv",
-    "season": 1,
-    "episode": 21,
-    "backdrop": "https://image.tmdb.org/t/p/w500/lJJpL0ZtFa1fkudBAkyWBcjT8Zc.jpg",
-    "updatedAt": "2026-12-11T07:00:01.839Z"
-  },
-  {
-    "id": "283428",
-    "title": "The Ramparts of Ice",
-    "type": "tv",
-    "season": 1,
-    "episode": 25,
-    "backdrop": "https://image.tmdb.org/t/p/w500/5p7lIdbxL1XoIsg9iocPshqqBwj.jpg",
-    "updatedAt": "2026-12-11T06:56:55.975Z"
-  },
-  {
-    "id": "117061",
-    "title": "The Detective Is Already Dead",
-    "type": "tv",
-    "season": 2,
-    "episode": 7,
-    "backdrop": "https://image.tmdb.org/t/p/w500/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-    "updatedAt": "2026-12-11T06:55:38.917Z"
-  },
-  {
-    "id": "64840",
-    "title": "Signal",
-    "type": "tv",
-    "season": 1,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
-    "updatedAt": "2026-12-11T06:52:01.813Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
-    "type": "tv",
-    "season": 20,
-    "episode": 96,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-11T06:42:31.540Z"
-  },
-  {
-    "id": "200777",
-    "title": "The Iceblade Sorcerer Shall Rule the World",
-    "type": "tv",
-    "season": 2,
-    "episode": 7,
-    "backdrop": "https://image.tmdb.org/t/p/w500/qKKKfTqcFrUv11az5XAfG9yzIJN.jpg",
-    "updatedAt": "2026-12-11T06:41:02.581Z"
-  },
-  {
-    "id": "84454",
-    "title": "Broken but Beautiful",
-    "type": "tv",
-    "season": 3,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/2XjkYwlEaDzag1w3bUAfviwR9Vy.jpg",
-    "updatedAt": "2026-12-11T06:36:49.925Z"
   }
 ]
