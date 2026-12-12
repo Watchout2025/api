@@ -1,5 +1,98 @@
 [
   {
+    "id": "1726",
+    "title": "Iron Man",
+    "type": "movie",
+    "year": "2008",
+    "backdrop": "https://image.tmdb.org/t/p/w500/A1m5BJznmmsDyj25AnhDyFbBSJJ.jpg",
+    "updatedAt": "2026-12-12T06:21:20.349Z"
+  },
+  {
+    "id": "119051",
+    "title": "Wednesday",
+    "type": "tv",
+    "season": 2,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/Ah1bTTgIi5iqaEe9S3czK0vM0PT.jpg",
+    "updatedAt": "2026-12-12T06:18:59.926Z"
+  },
+  {
+    "id": "603",
+    "title": "The Matrix",
+    "type": "movie",
+    "year": "1999",
+    "backdrop": "https://image.tmdb.org/t/p/w500/cAZrhjWM6wcDASWH8GeEshoe1u2.jpg",
+    "updatedAt": "2026-12-12T06:15:27.669Z"
+  },
+  {
+    "id": "969681",
+    "title": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
+    "updatedAt": "2026-12-12T06:05:16.965Z"
+  },
+  {
+    "id": "259909",
+    "title": "Dexter: Resurrection",
+    "type": "tv",
+    "season": 2,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
+    "updatedAt": "2026-12-12T06:03:15.773Z"
+  },
+  {
+    "id": "71446",
+    "title": "Money Heist",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/loX6mroUITwULHqxLpmQ6QmMvu.jpg",
+    "updatedAt": "2026-12-12T03:55:06.805Z"
+  },
+  {
+    "id": "294607",
+    "title": "Trinity",
+    "type": "tv",
+    "season": 1,
+    "episode": 7,
+    "backdrop": "https://image.tmdb.org/t/p/w500/siNoW8QsO3yxiIw0waCejorzYzW.jpg",
+    "updatedAt": "2026-12-12T03:50:19.554Z"
+  },
+  {
+    "id": "124364",
+    "title": "FROM",
+    "type": "tv",
+    "season": 4,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
+    "updatedAt": "2026-12-12T03:45:43.994Z"
+  },
+  {
+    "id": "299534",
+    "title": "Avengers: Endgame",
+    "type": "movie",
+    "year": "2019",
+    "backdrop": "https://image.tmdb.org/t/p/w500/AtAgl6RsRNFh2um6v3redR6LERb.jpg",
+    "updatedAt": "2026-12-12T03:41:48.314Z"
+  },
+  {
+    "id": "1284041",
+    "title": "The Last House",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/9wCrNgVcaOhS5jPK9B5reFIWvxh.jpg",
+    "updatedAt": "2026-12-12T03:32:05.522Z"
+  },
+  {
+    "id": "8587",
+    "title": "The Lion King",
+    "type": "movie",
+    "year": "1994",
+    "backdrop": "https://image.tmdb.org/t/p/w500/3O5TCl4UmLeVGm6PSCf6uICq2dD.jpg",
+    "updatedAt": "2026-12-12T03:31:02.802Z"
+  },
+  {
     "id": "237338",
     "title": "High School Frenemy",
     "type": "tv",
@@ -33,15 +126,6 @@
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
     "updatedAt": "2026-12-12T02:31:36.655Z"
-  },
-  {
-    "id": "124364",
-    "title": "FROM",
-    "type": "tv",
-    "season": 4,
-    "episode": 10,
-    "backdrop": "https://image.tmdb.org/t/p/w500/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
-    "updatedAt": "2026-12-12T02:25:47.527Z"
   },
   {
     "id": "1451944",
@@ -84,87 +168,5 @@
     "episode": 10,
     "backdrop": "https://image.tmdb.org/t/p/w500/z4T6XZp1B3l6sr2KvPxVqAX4SCg.jpg",
     "updatedAt": "2026-12-11T14:01:19.039Z"
-  },
-  {
-    "id": "342384",
-    "title": "Dhai Chaal",
-    "type": "tv",
-    "season": 1,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/l0HOdeZSOnwcjqnZyxp7dXjZgcf.jpg",
-    "updatedAt": "2026-12-11T13:45:12.413Z"
-  },
-  {
-    "id": "256726",
-    "title": "Tantara",
-    "type": "tv",
-    "season": 1,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
-    "updatedAt": "2026-12-11T13:38:46.870Z"
-  },
-  {
-    "id": "1623160",
-    "title": "Proxies",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-    "updatedAt": "2026-12-11T13:35:05.789Z"
-  },
-  {
-    "id": "1515392",
-    "title": "Bad Day",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-    "updatedAt": "2026-12-11T13:34:09.796Z"
-  },
-  {
-    "id": "1158642",
-    "title": "Jean-Michel Basquiat",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg",
-    "updatedAt": "2026-12-11T13:33:37.804Z"
-  },
-  {
-    "id": "1641520",
-    "title": "DNK",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/oPg2mxZutBMGZ2hcvOd3wP3pN2V.jpg",
-    "updatedAt": "2026-12-11T13:33:02.333Z"
-  },
-  {
-    "id": "1392469",
-    "title": "Cocktail 2",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/a1jyjK5eeZIuf7celUVnoeouF2I.jpg",
-    "updatedAt": "2026-12-11T13:19:01.348Z"
-  },
-  {
-    "id": "1284041",
-    "title": "The Last House",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/9wCrNgVcaOhS5jPK9B5reFIWvxh.jpg",
-    "updatedAt": "2026-12-11T13:13:07.300Z"
-  },
-  {
-    "id": "1654581",
-    "title": "Nayyi Navelli",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/3aXMkyp0Pv2WGyvm2NUdtMXwY2P.jpg",
-    "updatedAt": "2026-12-11T07:04:13.949Z"
-  },
-  {
-    "id": "1624274",
-    "title": "Aaram",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
-    "updatedAt": "2026-12-11T07:03:18.461Z"
   }
 ]
