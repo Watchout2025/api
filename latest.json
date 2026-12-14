@@ -1,157 +1,20 @@
 [
   {
-    "id": "93878",
-    "title": "Criminal: Spain",
-    "type": "tv",
-    "season": 1,
-    "episode": 3,
-    "backdrop": "https://image.tmdb.org/t/p/w500/1MHLZXNZcr8jHZQ6Ir3XN53XV21.jpg",
-    "updatedAt": "2026-12-13T14:21:19.415Z"
-  },
-  {
-    "id": "93886",
-    "title": "Criminal: Germany",
-    "type": "tv",
-    "season": 1,
-    "episode": 3,
-    "backdrop": "https://image.tmdb.org/t/p/w500/tIG4rJFahKefMKBwPQyzy1UvNba.jpg",
-    "updatedAt": "2026-12-13T14:18:39.816Z"
-  },
-  {
-    "id": "92926",
-    "title": "Criminal: UK",
-    "type": "tv",
-    "season": 2,
-    "episode": 4,
-    "backdrop": "https://image.tmdb.org/t/p/w500/6BlpGzkl1ZYnW1z0rlVjs6aHqld.jpg",
-    "updatedAt": "2026-12-13T14:17:10.919Z"
-  },
-  {
-    "id": "1508266",
-    "title": "Minamahal",
-    "type": "movie",
-    "year": "2025",
-    "backdrop": "https://image.tmdb.org/t/p/w500/c2g7A3I6IE0fCVLqaioK8S4lQk2.jpg",
-    "updatedAt": "2026-12-13T09:37:53.074Z"
-  },
-  {
-    "id": "1709391",
-    "title": "Hanuman Ansh",
+    "id": "969681",
+    "title": "Spider-Man: Brand New Day",
     "type": "movie",
     "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/5w0NtLHeDHd0jknXhArLvuvh57H.jpg",
-    "updatedAt": "2026-12-13T09:36:22.778Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
+    "updatedAt": "2026-12-14T06:51:50.909Z"
   },
   {
-    "id": "1392469",
-    "title": "Cocktail 2",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/a1jyjK5eeZIuf7celUVnoeouF2I.jpg",
-    "updatedAt": "2026-12-13T09:24:40.043Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
+    "id": "306611",
+    "title": "Good Boy",
     "type": "tv",
-    "season": 20,
-    "episode": 98,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-13T06:34:41.792Z"
-  },
-  {
-    "id": "259140",
-    "title": "Ranma1/2",
-    "type": "tv",
-    "season": 1,
-    "episode": 35,
-    "backdrop": "https://image.tmdb.org/t/p/w500/droFtfgkO9hBTFpg0CpBZ8NYZr8.jpg",
-    "updatedAt": "2026-12-13T06:33:23.136Z"
-  },
-  {
-    "id": "103540",
-    "title": "Percy Jackson and the Olympians",
-    "type": "tv",
-    "season": 3,
-    "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/m2CJO1IFnoem4YEDxq9RdpPKGZT.jpg",
-    "updatedAt": "2026-12-13T06:31:05.600Z"
-  },
-  {
-    "id": "247769",
-    "title": "The Great Indian Kapil Show",
-    "type": "tv",
-    "season": 5,
-    "episode": 12,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cACVBkXIekKwpdjVET7qtGWbC5J.jpg",
-    "updatedAt": "2026-12-13T06:27:41.241Z"
-  },
-  {
-    "id": "1655020",
-    "title": "John Doe",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
-    "updatedAt": "2026-12-13T06:26:34.785Z"
-  },
-  {
-    "id": "1757585",
-    "title": "WWE Wrestlepalooza 2026",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/g7FwpTQf6EYD9cH2mvR0Z4tzneR.jpg",
-    "updatedAt": "2026-12-13T06:25:45.991Z"
-  },
-  {
-    "id": "696047",
-    "title": "Citizen of a Kind",
-    "type": "movie",
-    "year": "2024",
-    "backdrop": "https://image.tmdb.org/t/p/w500/4AMAfqTnYsYESpZwJ3eXAOKg4al.jpg",
-    "updatedAt": "2026-12-13T06:24:20.247Z"
-  },
-  {
-    "id": "62835",
-    "title": "Colombiana",
-    "type": "movie",
-    "year": "2011",
-    "backdrop": "https://image.tmdb.org/t/p/w500/xjaHoGnq4VJoRohrNk80aZdFP79.jpg",
-    "updatedAt": "2026-12-13T06:24:00.607Z"
-  },
-  {
-    "id": "1450342",
-    "title": "Bhogi",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/4osberDmqjznGiwm6jjaw9AXejw.jpg",
-    "updatedAt": "2026-12-13T06:23:01.232Z"
-  },
-  {
-    "id": "212204",
-    "title": "Twinkling Watermelon",
-    "type": "tv",
-    "season": 1,
-    "episode": 16,
-    "backdrop": "https://image.tmdb.org/t/p/w500/fSGRWMjKdkyWLbNVawf4P0H19o0.jpg",
-    "updatedAt": "2026-12-13T05:27:13.351Z"
-  },
-  {
-    "id": "283297",
-    "title": "Sterling Point",
-    "type": "tv",
-    "season": 1,
-    "episode": 4,
-    "backdrop": "https://image.tmdb.org/t/p/w500/ieepBliPqckTatnBCGWFRleTGed.jpg",
-    "updatedAt": "2026-12-13T05:24:51.014Z"
-  },
-  {
-    "id": "281009",
-    "title": "The Jewel of Section E",
-    "type": "tv",
-    "season": 2,
-    "episode": 9,
-    "backdrop": "https://image.tmdb.org/t/p/w500/vyC7bYAd3lPHeg47VDz4iZ97wRP.jpg",
-    "updatedAt": "2026-12-13T05:22:37.887Z"
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/dq9ZWP6NOs6F1wTNQej4uHlf3qp.jpg",
+    "updatedAt": "2026-12-14T06:47:18.482Z"
   },
   {
     "id": "324799",
@@ -160,15 +23,155 @@
     "season": 1,
     "episode": 1,
     "backdrop": "https://image.tmdb.org/t/p/w500/6d6mNAYbqa94O4V2VGfZucd2e1t.jpg",
-    "updatedAt": "2026-12-13T04:16:43.763Z"
+    "updatedAt": "2026-12-14T06:43:45.922Z"
   },
   {
-    "id": "213375",
-    "title": "VisionQuest",
+    "id": "342135",
+    "title": "The Scent of Karma",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/xmjZQBzWHTyBhlv10zeXIczolpg.jpg",
+    "updatedAt": "2026-12-14T06:40:21.458Z"
+  },
+  {
+    "id": "299952",
+    "title": "The Early Spring",
+    "type": "tv",
+    "season": 1,
+    "episode": 24,
+    "backdrop": "https://image.tmdb.org/t/p/w500/q1VfrW33zJYUayakX2S8dWjadRy.jpg",
+    "updatedAt": "2026-12-14T06:28:40.349Z"
+  },
+  {
+    "id": "91314",
+    "title": "Transformers: Age of Extinction",
+    "type": "movie",
+    "year": "2014",
+    "backdrop": "https://image.tmdb.org/t/p/w500/wnYaT3SmpDGC6jvb10zY7wCWS9o.jpg",
+    "updatedAt": "2026-12-14T06:03:28.770Z"
+  },
+  {
+    "id": "1402181",
+    "title": "Scene",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/jrS8H3jELH7LBXNzFT3mWJvSDpS.jpg",
+    "updatedAt": "2026-12-14T06:01:55.849Z"
+  },
+  {
+    "id": "1284041",
+    "title": "The Last House",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/9wCrNgVcaOhS5jPK9B5reFIWvxh.jpg",
+    "updatedAt": "2026-12-14T05:58:06.433Z"
+  },
+  {
+    "id": "85077",
+    "title": "The Chosen",
+    "type": "tv",
+    "season": 6,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
+    "updatedAt": "2026-12-14T05:56:00.474Z"
+  },
+  {
+    "id": "279388",
+    "title": "Pursuit of Jade",
+    "type": "tv",
+    "season": 1,
+    "episode": 10,
+    "backdrop": "https://image.tmdb.org/t/p/w500/yFOHbKXwDMnxBVgz78vOzqI1Ock.jpg",
+    "updatedAt": "2026-12-14T05:44:08.781Z"
+  },
+  {
+    "id": "291507",
+    "title": "The Body",
     "type": "tv",
     "season": 1,
     "episode": 8,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
-    "updatedAt": "2026-12-13T03:41:43.457Z"
+    "backdrop": "https://image.tmdb.org/t/p/w500/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+    "updatedAt": "2026-12-14T05:43:08.041Z"
+  },
+  {
+    "id": "314939",
+    "title": "A Love Other Than Yours",
+    "type": "tv",
+    "season": 1,
+    "episode": 14,
+    "backdrop": "https://image.tmdb.org/t/p/w500/auiu4giz7AMlLlaRpZPlOP3mgIT.jpg",
+    "updatedAt": "2026-12-14T05:41:05.546Z"
+  },
+  {
+    "id": "210733",
+    "title": "Hidden Love",
+    "type": "tv",
+    "season": 1,
+    "episode": 25,
+    "backdrop": "https://image.tmdb.org/t/p/w500/lVlTnDwfD3cZxywI4972YRTEa1Y.jpg",
+    "updatedAt": "2026-12-14T05:40:02.593Z"
+  },
+  {
+    "id": "340658",
+    "title": "Our First Love",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/7tXNmAuALfNyKdloUTmcLPxj1TU.jpg",
+    "updatedAt": "2026-12-14T05:11:07.933Z"
+  },
+  {
+    "id": "293142",
+    "title": "Story Starts from Bed",
+    "type": "tv",
+    "season": null,
+    "episode": null,
+    "backdrop": "https://image.tmdb.org/t/p/w500/XqCU22LSK2FaN8HJAS1ygaTN6O.jpg",
+    "updatedAt": "2026-12-14T05:08:15.750Z"
+  },
+  {
+    "id": "258862",
+    "title": "Sacred Jewel",
+    "type": "tv",
+    "season": 1,
+    "episode": 3,
+    "backdrop": "https://image.tmdb.org/t/p/w500/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
+    "updatedAt": "2026-12-14T05:05:10.197Z"
+  },
+  {
+    "id": "11436",
+    "title": "Bigg Boss",
+    "type": "tv",
+    "season": 20,
+    "episode": 99,
+    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
+    "updatedAt": "2026-12-14T05:02:57.863Z"
+  },
+  {
+    "id": "154825",
+    "title": "Business Proposal",
+    "type": "tv",
+    "season": 1,
+    "episode": 11,
+    "backdrop": "https://image.tmdb.org/t/p/w500/3ARq4Fmu6xApIdv5LmKO7W6Zf4R.jpg",
+    "updatedAt": "2026-12-13T18:03:01.040Z"
+  },
+  {
+    "id": "664413",
+    "title": "365 Days",
+    "type": "movie",
+    "year": "2020",
+    "backdrop": "https://image.tmdb.org/t/p/w500/am7bBtf7RUDCjRVf3rU3WpDMreG.jpg",
+    "updatedAt": "2026-12-13T16:11:47.177Z"
+  },
+  {
+    "id": "288603",
+    "title": "Never-Ending Summer",
+    "type": "tv",
+    "season": 1,
+    "episode": 29,
+    "backdrop": "https://image.tmdb.org/t/p/w500/criVBLT4oTReSvMnw5fq2gSGrsF.jpg",
+    "updatedAt": "2026-12-13T15:11:43.847Z"
   }
 ]
