@@ -1,5 +1,102 @@
 [
   {
+    "id": "335787",
+    "title": "Family Full House with Rohit Sharma",
+    "type": "tv",
+    "season": 1,
+    "episode": 27,
+    "backdrop": "https://image.tmdb.org/t/p/w500/bWyYwK9ecgUlGBt9J8qym8VqfMw.jpg",
+    "updatedAt": "2026-12-21T14:07:16.487Z"
+  },
+  {
+    "id": "258862",
+    "title": "Sacred Jewel",
+    "type": "tv",
+    "season": 1,
+    "episode": 5,
+    "backdrop": "https://image.tmdb.org/t/p/w500/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
+    "updatedAt": "2026-12-21T14:04:57.191Z"
+  },
+  {
+    "id": "8426",
+    "title": "MTV Roadies",
+    "type": "tv",
+    "season": 21,
+    "episode": 20,
+    "backdrop": "https://image.tmdb.org/t/p/w500/2kEe8kiXc0cJUdmwIjnhXwxIEPL.jpg",
+    "updatedAt": "2026-12-21T14:03:15.871Z"
+  },
+  {
+    "id": "247769",
+    "title": "The Great Indian Kapil Show",
+    "type": "tv",
+    "season": 5,
+    "episode": 13,
+    "backdrop": "https://image.tmdb.org/t/p/w500/cACVBkXIekKwpdjVET7qtGWbC5J.jpg",
+    "updatedAt": "2026-12-21T14:00:37.895Z"
+  },
+  {
+    "id": "31910",
+    "title": "Naruto Shippūden",
+    "type": "tv",
+    "season": 19,
+    "episode": 394,
+    "backdrop": "https://image.tmdb.org/t/p/w500/iIqND8Ll1y7FJQ1uyAQL8mGbDgU.jpg",
+    "updatedAt": "2026-12-21T13:58:42.848Z"
+  },
+  {
+    "id": "256726",
+    "title": "Tantara",
+    "type": "tv",
+    "season": 1,
+    "episode": 15,
+    "backdrop": "https://image.tmdb.org/t/p/w500/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
+    "updatedAt": "2026-12-21T13:52:28.519Z"
+  },
+  {
+    "id": "11436",
+    "title": "Bigg Boss",
+    "type": "tv",
+    "season": 20,
+    "episode": 106,
+    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
+    "updatedAt": "2026-12-21T13:49:17.391Z"
+  },
+  {
+    "id": "259909",
+    "title": "Dexter: Resurrection",
+    "type": "tv",
+    "season": 2,
+    "episode": 8,
+    "backdrop": "https://image.tmdb.org/t/p/w500/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
+    "updatedAt": "2026-12-21T13:47:48.542Z"
+  },
+  {
+    "id": "236356",
+    "title": "Family Matters",
+    "type": "tv",
+    "season": 1,
+    "episode": 6,
+    "backdrop": "https://image.tmdb.org/t/p/w500/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
+    "updatedAt": "2026-12-20T03:26:55.074Z"
+  },
+  {
+    "id": "693134",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "year": "2024",
+    "backdrop": "https://image.tmdb.org/t/p/w500/8U6ww9eHilD88wmU3CDF4ANmRmH.jpg",
+    "updatedAt": "2026-12-20T03:24:48.714Z"
+  },
+  {
+    "id": "552524",
+    "title": "Lilo & Stitch",
+    "type": "movie",
+    "year": "2025",
+    "backdrop": "https://image.tmdb.org/t/p/w500/9qqYLAHCpA4gLUl7Irhm2SBZr5X.jpg",
+    "updatedAt": "2026-12-20T03:21:37.906Z"
+  },
+  {
     "id": "291392",
     "title": "Love For You",
     "type": "tv",
@@ -34,15 +131,6 @@
     "episode": 10,
     "backdrop": "https://image.tmdb.org/t/p/w500/h4hRKSbgtn9l7AmD5nph5vlYyJo.jpg",
     "updatedAt": "2026-12-20T02:55:53.881Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
-    "type": "tv",
-    "season": 20,
-    "episode": 104,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-20T02:55:02.905Z"
   },
   {
     "id": "504949",
@@ -83,88 +171,5 @@
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/ybs7HMG2emanRD1n9goaVAtXiVn.jpg",
     "updatedAt": "2026-12-19T12:49:51.397Z"
-  },
-  {
-    "id": "1884240",
-    "title": "Doomsday Avengers",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "",
-    "updatedAt": "2026-12-19T12:48:47.204Z"
-  },
-  {
-    "id": "1417487",
-    "title": "Chor Nikal Ke Bhaga 2",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-    "updatedAt": "2026-12-19T12:47:20.141Z"
-  },
-  {
-    "id": "1384528",
-    "title": "O.M: Operation Mole",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
-    "updatedAt": "2026-12-18T08:10:08.546Z"
-  },
-  {
-    "id": "1655020",
-    "title": "John Doe",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
-    "updatedAt": "2026-12-18T03:35:03.701Z"
-  },
-  {
-    "id": "342384",
-    "title": "Dhai Chaal",
-    "type": "tv",
-    "season": 1,
-    "episode": 15,
-    "backdrop": "https://image.tmdb.org/t/p/w500/l0HOdeZSOnwcjqnZyxp7dXjZgcf.jpg",
-    "updatedAt": "2026-12-18T03:29:18.189Z"
-  },
-  {
-    "id": "284430",
-    "title": "Deep Affection Eyes",
-    "type": "tv",
-    "season": 1,
-    "episode": 26,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hn73FLHv9s82B7D29RHaYcua8zz.jpg",
-    "updatedAt": "2026-12-18T03:24:25.260Z"
-  },
-  {
-    "id": "1505644",
-    "title": "ENE Repeat",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
-    "updatedAt": "2026-12-17T15:32:09.329Z"
-  },
-  {
-    "id": "1003596",
-    "title": "Avengers: Doomsday",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/nigNaieYLG1tvEbsXFU4BJeo8EU.jpg",
-    "updatedAt": "2026-12-17T09:19:26.696Z"
-  },
-  {
-    "id": "1170608",
-    "title": "Dune: Part Three",
-    "type": "movie",
-    "year": "2026",
-    "backdrop": "https://image.tmdb.org/t/p/w500/8uo444mNbbeCxRRM0wjbc6QDeHy.jpg",
-    "updatedAt": "2026-12-17T04:53:31.991Z"
-  },
-  {
-    "id": "230003",
-    "title": "The Cage",
-    "type": "tv",
-    "season": 2,
-    "episode": 5,
-    "backdrop": "https://image.tmdb.org/t/p/w500/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-    "updatedAt": "2026-12-17T04:26:12.447Z"
   }
 ]
