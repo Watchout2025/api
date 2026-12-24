@@ -1,11 +1,37 @@
 [
   {
+    "id": "310209",
+    "title": "Nine to Six",
+    "type": "tv",
+    "season": 1,
+    "episode": 9,
+    "backdrop": "https://image.tmdb.org/t/p/w500/9TVdc92eyL2R93dnKV0Ah7LOXw2.jpg",
+    "updatedAt": "2026-12-24T04:49:56.084Z"
+  },
+  {
+    "id": "1704200",
+    "title": "Hail Mary",
+    "type": "movie",
+    "year": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w500/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+    "updatedAt": "2026-12-24T04:46:31.404Z"
+  },
+  {
+    "id": "283428",
+    "title": "The Ramparts of Ice",
+    "type": "tv",
+    "season": 1,
+    "episode": 25,
+    "backdrop": "https://image.tmdb.org/t/p/w500/5p7lIdbxL1XoIsg9iocPshqqBwj.jpg",
+    "updatedAt": "2026-12-24T04:42:32.510Z"
+  },
+  {
     "id": "1444088",
     "title": "Pluto",
     "type": "movie",
     "year": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w500/cSiQqEN2IbNxWXNZ2YLd32DSVrK.jpg",
-    "updatedAt": "2026-12-23T13:09:22.177Z"
+    "updatedAt": "2026-12-23T16:17:28.599Z"
   },
   {
     "id": "9304",
@@ -142,32 +168,5 @@
     "episode": 20,
     "backdrop": "https://image.tmdb.org/t/p/w500/2kEe8kiXc0cJUdmwIjnhXwxIEPL.jpg",
     "updatedAt": "2026-12-21T14:03:15.871Z"
-  },
-  {
-    "id": "247769",
-    "title": "The Great Indian Kapil Show",
-    "type": "tv",
-    "season": 5,
-    "episode": 13,
-    "backdrop": "https://image.tmdb.org/t/p/w500/cACVBkXIekKwpdjVET7qtGWbC5J.jpg",
-    "updatedAt": "2026-12-21T14:00:37.895Z"
-  },
-  {
-    "id": "256726",
-    "title": "Tantara",
-    "type": "tv",
-    "season": 1,
-    "episode": 15,
-    "backdrop": "https://image.tmdb.org/t/p/w500/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
-    "updatedAt": "2026-12-21T13:52:28.519Z"
-  },
-  {
-    "id": "11436",
-    "title": "Bigg Boss",
-    "type": "tv",
-    "season": 20,
-    "episode": 106,
-    "backdrop": "https://image.tmdb.org/t/p/w500/hyPQPnMLlUqmLuFpzoUe6Hp8oXG.jpg",
-    "updatedAt": "2026-12-21T13:49:17.391Z"
   }
 ]
